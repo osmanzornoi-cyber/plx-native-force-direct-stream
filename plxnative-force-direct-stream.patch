@@ -1,0 +1,1808 @@
+--- a/locales/be/settings.json
++++ b/locales/be/settings.json
+@@ -203,7 +203,7 @@
+   "settings.playback.copy_profile_forced": "Налады прайгравання профілю {profile}.",
+   "settings.playback.unseated": "Абярыце профіль, каб змяніць гэта",
+   "settings.playback.quality.copy": "Найвышэйшая якасць, з якой прайграецца відэа. Файлы вышэй за яе канвертуе ваш сервер Plex. Таксама ў меню «Яшчэ» прайгравальніка.",
+-  "settings.playback.direct_play.copy": "«Аўтаматычна» прайгравае зыходны файл, калі тэлевізар можа, інакш сервер Plex канвертуе яго. «Адключана» заўсёды канвертуе. «Прымусова» прапускае праверкі: толькі для пошуку непаладак.",
++  "settings.playback.direct_play.copy": "Аўта выбірае найлепшы сумяшчальны спосаб. Прымусовы Direct Play спрабуе прайграць зыходны файл, не спадзеючыся на вынік праверкі сумяшчальнасці. Прымусовы Direct Stream просіць Plex перапакаваць зыходнае відэа ў іншы кантэйнер і пераўтвараць аўдыя толькі пры неабходнасці. Адключэнне выключае Direct Play, але дазваляе сумяшчальнае капіраванне патоку.",
+   "settings.playback.subtitle_size.copy": "Памер тэксту субцітраў. Субцітры-відарысы і са стылем маюць свой памер. Таксама ў раздзеле «Стыль» меню «Субцітры» прайгравальніка.",
+   "settings.playback.subtitle_position.copy": "Як высока на экране стаяць субцітры. Субцітры-відарысы і са стылем маюць сваю пазіцыю. Таксама ў раздзеле «Стыль» меню «Субцітры» прайгравальніка.",
+   "settings.playback.subtitle_color.copy": "Колер тэксту субцітраў. Субцітры са стылем маюць свае колеры, але белы тэкст бярэ выбраны; відарысы — ніколі. Шэрыя памяншаюць яркасць усіх. Таксама ў раздзеле «Колер» меню «Субцітры» плэера.",
+@@ -408,5 +408,7 @@
+   "settings.audio.group_subtitles": "Субцітры",
+   "settings.audio.group_look": "Выгляд",
+   "settings.playback.overridden_value": "Не ўлічваецца",
+-  "settings.audio.page_copy": "Моўныя налады гуку і субцітраў сінхранізуюцца з уліковым запісам Plex. Налады прайгравання належаць кожнаму профілю."
++  "settings.audio.page_copy": "Моўныя налады гуку і субцітраў сінхранізуюцца з уліковым запісам Plex. Налады прайгравання належаць кожнаму профілю.",
++  "settings.playback.force_direct_stream": "Прымусовы Direct Stream (дадаткова)",
++  "settings.playback.force_direct_stream.short": "Прымусовы паток"
+ }
+--- a/locales/ca/settings.json
++++ b/locales/ca/settings.json
+@@ -200,7 +200,7 @@
+   "settings.playback.copy_profile_forced": "Configuració de reproducció del perfil {profile}.",
+   "settings.playback.unseated": "Tria un perfil per modificar aquesta opció",
+   "settings.playback.quality.copy": "La qualitat màxima a la qual es reprodueix un vídeo. El teu servidor Plex converteix els fitxers que la superen. També es troba al menú Més del reproductor.",
+-  "settings.playback.direct_play.copy": "Automàtic reprodueix el fitxer original si el televisor ho permet; si no, el teu servidor Plex el converteix. Desactivat sempre el converteix. Forçar omet les comprovacions: només per diagnosticar problemes.",
++  "settings.playback.direct_play.copy": "Automàtic tria la millor opció compatible. Forçar Direct Play prova de reproduir el fitxer original sense confiar en el resultat de compatibilitat. Forçar Direct Stream demana a Plex que copiï el vídeo original en un contenidor nou i que només converteixi l’àudio si cal. Desactivat desactiva Direct Play, però encara permet copiar un flux compatible.",
+   "settings.playback.subtitle_size.copy": "La mida del text dels subtítols. Els subtítols d'imatge i els que tenen estil propi conserven la seva mida. També es troba a Estil, dins del menú Subtítols del reproductor.",
+   "settings.playback.subtitle_position.copy": "A quina altura apareixen els subtítols a la imatge. Els subtítols d'imatge i els que tenen estil propi conserven la seva posició. També es troba a Estil, dins del menú Subtítols del reproductor.",
+   "settings.playback.subtitle_color.copy": "El color del text dels subtítols. Els subtítols amb estil conserven els seus colors, i el text blanc que hi ha segueix l'opció triada; els d'imatge, mai. Els grisos atenuen tots els subtítols. També es troba a Color, dins del menú Subtítols del reproductor.",
+@@ -405,5 +405,7 @@
+   "settings.audio.group_subtitles": "Subtítols",
+   "settings.audio.group_look": "Aspecte",
+   "settings.playback.overridden_value": "Substituïda",
+-  "settings.audio.page_copy": "Les preferències d'idioma de l'àudio i dels subtítols se sincronitzen amb el teu compte de Plex. Els paràmetres de reproducció pertanyen a cada perfil."
++  "settings.audio.page_copy": "Les preferències d'idioma de l'àudio i dels subtítols se sincronitzen amb el teu compte de Plex. Els paràmetres de reproducció pertanyen a cada perfil.",
++  "settings.playback.force_direct_stream": "Forçar Direct Stream (avançat)",
++  "settings.playback.force_direct_stream.short": "Forçar flux"
+ }
+--- a/locales/de/settings.json
++++ b/locales/de/settings.json
+@@ -197,7 +197,7 @@
+   "settings.playback.copy_profile_forced": "Wiedergabeeinstellungen für das Profil {profile}.",
+   "settings.playback.unseated": "Wähle ein Profil, um dies zu ändern",
+   "settings.playback.quality.copy": "Die höchste Qualität, in der ein Video abgespielt wird. Größere Dateien konvertiert dein Plex-Server passend. Auch im Menü „Mehr“ des Players verfügbar.",
+-  "settings.playback.direct_play.copy": "„Automatisch“ spielt die Originaldatei ab, wenn dieser Fernseher es kann; sonst konvertiert dein Plex-Server sie. „Deaktiviert“ konvertiert immer. „Erzwungen“ überspringt alle Prüfungen: nur zur Fehlersuche.",
++  "settings.playback.direct_play.copy": "Automatisch wählt den besten kompatiblen Wiedergabeweg. Direct Play erzwingen versucht die Originaldatei abzuspielen, ohne dem Kompatibilitätsergebnis zu vertrauen. Direct Stream erzwingen weist Plex an, das Originalvideo in einen neuen Container zu kopieren und Audio nur bei Bedarf umzuwandeln. Deaktiviert Direct Play, erlaubt aber weiterhin kompatibles Stream-Kopieren.",
+   "settings.playback.subtitle_size.copy": "Wie groß der Untertiteltext ist. Bild- und formatierte Untertitel behalten ihre eigene Größe. Auch unter „Stil“ im Untertitelmenü des Players.",
+   "settings.playback.subtitle_position.copy": "Wie hoch Untertitel im Bild stehen. Bild- und formatierte Untertitel behalten ihre eigene Position. Auch unter „Stil“ im Untertitelmenü des Players.",
+   "settings.playback.subtitle_color.copy": "Die Farbe des Untertiteltexts. Formatierte Untertitel behalten ihre eigenen Farben, weißer Text darin folgt der Auswahl; Bilduntertitel nie. Die Grautöne dunkeln alle Untertitel ab. Auch unter „Farbe“ im Untertitelmenü des Players.",
+@@ -402,5 +402,7 @@
+   "settings.audio.group_subtitles": "Untertitel",
+   "settings.audio.group_look": "Darstellung",
+   "settings.playback.overridden_value": "Überschrieben",
+-  "settings.audio.page_copy": "Sprachpräferenzen für Audio und Untertitel werden mit deinem Plex-Konto synchronisiert. Wiedergabeeinstellungen gehören zu jedem Profil."
++  "settings.audio.page_copy": "Sprachpräferenzen für Audio und Untertitel werden mit deinem Plex-Konto synchronisiert. Wiedergabeeinstellungen gehören zu jedem Profil.",
++  "settings.playback.force_direct_stream": "Direct Stream erzwingen (erweitert)",
++  "settings.playback.force_direct_stream.short": "Stream erzwingen"
+ }
+--- a/locales/en/settings.json
++++ b/locales/en/settings.json
+@@ -812,8 +812,16 @@
+     "description": "Explanation under the title of the Default quality picker (Settings, Video & playback). Describes the ceiling and says the same control is in the player's More menu (the More menu drops its Quality section only under Forced Direct Play, where this text is replaced by the Force note)."
+   },
+   "settings.playback.direct_play.copy": {
+-    "value": "Auto plays the original file when this television can; otherwise your Plex server converts it. Disabled always converts. Force skips every check: for troubleshooting only.",
+-    "description": "Explanation under the title of the Direct Play picker. Names its three modes in order: Auto, Disabled and Force (the picker's third option, 'Force Direct Play (advanced)'). While Force is on the Force note replaces it."
++    "value": "Auto chooses the best compatible route. Force Direct Play tries the original file without trusting the compatibility result. Force Direct Stream asks Plex to copy the original video into a new container and convert audio only when needed. Disabled turns off Direct Play but still allows a compatible stream copy.",
++    "description": "Explanation under the title of the Direct Play picker. Names Auto, Force Direct Play, Force Direct Stream and Disabled. Force modes are best-effort and may fail at the TV or server."
++  },
++  "settings.playback.force_direct_stream": {
++    "value": "Force Direct Stream (advanced)",
++    "description": "Direct Play picker option. Requests that Plex copy the original video stream into a compatible container and convert audio only when needed; it is best-effort."
++  },
++  "settings.playback.force_direct_stream.short": {
++    "value": "Force Stream",
++    "description": "Short read-out for the Force Direct Stream playback preference."
+   },
+   "settings.playback.subtitle_size.copy": {
+     "value": "How large subtitle text is. Picture and styled subtitles keep their own size. Also under Style in the player's Subtitles menu.",
+--- a/locales/es/settings.json
++++ b/locales/es/settings.json
+@@ -200,7 +200,7 @@
+   "settings.playback.copy_profile_forced": "Ajustes de reproducción del perfil {profile}.",
+   "settings.playback.unseated": "Elige un perfil para cambiar esto",
+   "settings.playback.quality.copy": "La calidad máxima a la que se reproduce un vídeo. Tu servidor Plex convierte los archivos que la superan. También está en el menú Más del reproductor.",
+-  "settings.playback.direct_play.copy": "Automático reproduce el archivo original si el televisor puede; si no, tu servidor Plex lo convierte. Desactivado siempre lo convierte. Forzar omite las comprobaciones: solo para diagnosticar.",
++  "settings.playback.direct_play.copy": "Automático elige la mejor ruta compatible. Forzar Direct Play intenta reproducir el archivo original sin confiar en el resultado de compatibilidad. Forzar Direct Stream pide a Plex que copie el vídeo original en un contenedor nuevo y convierta el audio solo cuando sea necesario. Desactivado deshabilita Direct Play, pero sigue permitiendo copiar una transmisión compatible.",
+   "settings.playback.subtitle_size.copy": "El tamaño del texto de los subtítulos. Los subtítulos de imagen y con estilo mantienen el suyo. También en Estilo, dentro del menú Subtítulos del reproductor.",
+   "settings.playback.subtitle_position.copy": "A qué altura aparecen los subtítulos en la imagen. Los de imagen y con estilo mantienen su posición. También en Estilo, dentro del menú Subtítulos del reproductor.",
+   "settings.playback.subtitle_color.copy": "El color del texto de los subtítulos. Los subtítulos con estilo mantienen sus colores y el texto blanco de ellos sigue tu elección; los de imagen, nunca. Los grises atenúan todos los subtítulos. También en Color, dentro del menú Subtítulos del reproductor.",
+@@ -405,5 +405,7 @@
+   "settings.audio.group_subtitles": "Subtítulos",
+   "settings.audio.group_look": "Aspecto",
+   "settings.playback.overridden_value": "Anulada",
+-  "settings.audio.page_copy": "Las preferencias de idioma del audio y los subtítulos se sincronizan con tu cuenta de Plex. Los ajustes de reproducción pertenecen a cada perfil."
++  "settings.audio.page_copy": "Las preferencias de idioma del audio y los subtítulos se sincronizan con tu cuenta de Plex. Los ajustes de reproducción pertenecen a cada perfil.",
++  "settings.playback.force_direct_stream": "Forzar Direct Stream (avanzado)",
++  "settings.playback.force_direct_stream.short": "Forzar transmisión"
+ }
+--- a/locales/fr/settings.json
++++ b/locales/fr/settings.json
+@@ -200,7 +200,7 @@
+   "settings.playback.copy_profile_forced": "Réglages de lecture du profil {profile}.",
+   "settings.playback.unseated": "Choisissez un profil pour modifier ceci",
+   "settings.playback.quality.copy": "La qualité maximale à laquelle une vidéo est lue. Les fichiers plus volumineux sont convertis par votre serveur Plex pour s’y adapter. Également disponible dans le menu Plus du lecteur.",
+-  "settings.playback.direct_play.copy": "Auto lit le fichier original lorsque ce téléviseur le peut ; sinon, votre serveur Plex le convertit. Désactivée convertit toujours. Forcée ignore toutes les vérifications : réservé au dépannage.",
++  "settings.playback.direct_play.copy": "Auto choisit le meilleur mode compatible. Forcer Direct Play tente de lire le fichier original sans tenir compte du résultat de compatibilité. Forcer Direct Stream demande à Plex de copier la vidéo originale dans un nouveau conteneur et de ne convertir l’audio qu’en cas de besoin. Désactivée désactive Direct Play, mais autorise toujours la copie d’un flux compatible.",
+   "settings.playback.subtitle_size.copy": "La taille du texte des sous-titres. Les sous-titres image et stylisés conservent leur propre taille. Également sous Style dans le menu Sous-titres du lecteur.",
+   "settings.playback.subtitle_position.copy": "La hauteur des sous-titres sur l’image. Les sous-titres image et stylisés conservent leur propre position. Également sous Style dans le menu Sous-titres du lecteur.",
+   "settings.playback.subtitle_color.copy": "La couleur du texte des sous-titres. Les sous-titres stylisés conservent leurs propres couleurs, et leur texte blanc suit votre choix ; les sous-titres image, jamais. Les gris assombrissent tous les sous-titres. Également sous Couleur dans le menu Sous-titres du lecteur.",
+@@ -405,5 +405,7 @@
+   "settings.audio.group_subtitles": "Sous-titres",
+   "settings.audio.group_look": "Apparence",
+   "settings.playback.overridden_value": "Remplacée",
+-  "settings.audio.page_copy": "Les préférences de langue audio et sous-titres sont synchronisées avec votre compte Plex. Les réglages de lecture sont propres à chaque profil."
++  "settings.audio.page_copy": "Les préférences de langue audio et sous-titres sont synchronisées avec votre compte Plex. Les réglages de lecture sont propres à chaque profil.",
++  "settings.playback.force_direct_stream": "Forcer Direct Stream (avancé)",
++  "settings.playback.force_direct_stream.short": "Flux forcé"
+ }
+--- a/locales/hu/settings.json
++++ b/locales/hu/settings.json
+@@ -197,7 +197,7 @@
+   "settings.playback.copy_profile_forced": "Lejátszási beállítások – profil: {profile}.",
+   "settings.playback.unseated": "A módosításhoz válasszon profilt",
+   "settings.playback.quality.copy": "A videók lejátszásának legmagasabb minősége. A nagyobb fájlokat a Plex-szerver ehhez igazítva konvertálja. A lejátszó Továbbiak menüjében is elérhető.",
+-  "settings.playback.direct_play.copy": "Az Automatikus az eredeti fájlt játssza le, ha a TV képes rá; különben a Plex-szerver konvertálja. A Kikapcsolva mindig konvertál. A Kényszerített minden ellenőrzést kihagy: csak hibaelhárításhoz.",
++  "settings.playback.direct_play.copy": "Az Automatikus választja a legjobb kompatibilis lejátsási módot. A Kényszerített Direct Play a kompatibilitási eredményt figyelmen kívül hagyva próbálja lejátszani az eredeti fájlt. A Kényszerített Direct Stream arra kéri a Plexet, hogy az eredeti videót új konténerbe másolja, és csak szükség esetén alakítsa át a hangot. A Kikapcsolva letiltja a Direct Playt, de a kompatibilis stream-másolást továbbra is engedélyezi.",
+   "settings.playback.subtitle_size.copy": "A feliratszöveg mérete. A képalapú és formázott feliratok megtartják saját méretüket. A lejátszó Feliratok menüjében, a Stílus alatt is elérhető.",
+   "settings.playback.subtitle_position.copy": "A feliratok magassága a képen. A képalapú és formázott feliratok megtartják saját helyüket. A lejátszó Feliratok menüjében, a Stílus alatt is elérhető.",
+   "settings.playback.subtitle_color.copy": "A feliratszöveg színe. A formázott feliratok megtartják saját színeiket, de bennük a fehér szöveg a választott színt kapja; a képalapú feliratok soha. A szürke választások minden feliratot sötétítenek. A lejátszó Feliratok menüjében, a Szín alatt is elérhető.",
+@@ -402,5 +402,7 @@
+   "settings.audio.group_subtitles": "Feliratok",
+   "settings.audio.group_look": "Megjelenés",
+   "settings.playback.overridden_value": "Felülírva",
+-  "settings.audio.page_copy": "Az hang- és feliratnyelvi beállítások szinkronizálódnak a Plex-fiókoddal. A lejátszási beállítások profilonként érvényesek."
++  "settings.audio.page_copy": "Az hang- és feliratnyelvi beállítások szinkronizálódnak a Plex-fiókoddal. A lejátszási beállítások profilonként érvényesek.",
++  "settings.playback.force_direct_stream": "Kényszerített Direct Stream (speciális)",
++  "settings.playback.force_direct_stream.short": "Kényszerített stream"
+ }
+--- a/locales/it/settings.json
++++ b/locales/it/settings.json
+@@ -200,7 +200,7 @@
+   "settings.playback.copy_profile_forced": "Impostazioni di riproduzione del profilo {profile}.",
+   "settings.playback.unseated": "Scegli un profilo per modificare queste impostazioni",
+   "settings.playback.quality.copy": "La qualità massima di riproduzione. Il server Plex converte i file più grandi per rispettarla. Disponibile anche nel menu Altro del lettore.",
+-  "settings.playback.direct_play.copy": "Auto riproduce il file originale se la TV può gestirlo; altrimenti il server Plex lo converte. Disattivato converte sempre. Forzato ignora tutti i controlli: solo per risolvere problemi.",
++  "settings.playback.direct_play.copy": "Auto sceglie il percorso compatibile migliore. Forza Direct Play tenta di riprodurre il file originale senza fidarsi del risultato del controllo di compatibilità. Forza Direct Stream chiede a Plex di copiare il video originale in un nuovo contenitore e di convertire l’audio solo quando necessario. Disattivato disabilita Direct Play, ma consente comunque la copia compatibile del flusso.",
+   "settings.playback.subtitle_size.copy": "Le dimensioni del testo dei sottotitoli. I sottotitoli in formato immagine e stilizzati mantengono le proprie dimensioni. Disponibile anche alla voce Stile nel menu Sottotitoli del lettore.",
+   "settings.playback.subtitle_position.copy": "L'altezza a cui si posizionano i sottotitoli sul video. I sottotitoli in formato immagine e stilizzati mantengono la propria posizione. Disponibile anche alla voce Stile nel menu Sottotitoli del lettore.",
+   "settings.playback.subtitle_color.copy": "Il colore del testo dei sottotitoli. I sottotitoli stilizzati mantengono i propri colori e il loro testo bianco segue la scelta; quelli in formato immagine mai. I grigi attenuano tutti i sottotitoli. Disponibile anche alla voce Colore nel menu Sottotitoli del lettore.",
+@@ -405,5 +405,7 @@
+   "settings.audio.group_subtitles": "Sottotitoli",
+   "settings.audio.group_look": "Aspetto",
+   "settings.playback.overridden_value": "Sostituita",
+-  "settings.audio.page_copy": "Le preferenze di lingua per audio e sottotitoli sono sincronizzate con il tuo account Plex. Le impostazioni di riproduzione appartengono a ciascun profilo."
++  "settings.audio.page_copy": "Le preferenze di lingua per audio e sottotitoli sono sincronizzate con il tuo account Plex. Le impostazioni di riproduzione appartengono a ciascun profilo.",
++  "settings.playback.force_direct_stream": "Forza Direct Stream (avanzato)",
++  "settings.playback.force_direct_stream.short": "Stream forzato"
+ }
+--- a/locales/nl/settings.json
++++ b/locales/nl/settings.json
+@@ -197,7 +197,7 @@
+   "settings.playback.copy_profile_forced": "Afspeelinstellingen voor het profiel {profile}.",
+   "settings.playback.unseated": "Kies een profiel om dit te wijzigen",
+   "settings.playback.quality.copy": "De hoogste kwaliteit waarin een video speelt. Grotere bestanden converteert je Plex-server passend. Ook beschikbaar in de speler onder Meer.",
+-  "settings.playback.direct_play.copy": "Auto speelt het originele bestand af als deze tv dat kan; anders converteert je Plex-server het. Uitgeschakeld converteert altijd. Geforceerd slaat elke controle over: alleen voor probleemoplossing.",
++  "settings.playback.direct_play.copy": "Auto kiest de beste compatibele afspeelmethode. Forceer Direct Play probeert het originele bestand af te spelen zonder op het compatibiliteitsresultaat te vertrouwen. Forceer Direct Stream vraagt Plex de originele video naar een nieuwe container te kopiëren en alleen audio om te zetten wanneer dat nodig is. Uitgeschakeld schakelt Direct Play uit, maar staat compatibel streamkopiëren nog toe.",
+   "settings.playback.subtitle_size.copy": "Hoe groot ondertiteltekst is. Beeld- en opgemaakte ondertitels houden hun eigen grootte. Ook onder Stijl in het ondertitelmenu van de speler.",
+   "settings.playback.subtitle_position.copy": "Hoe hoog ondertitels in beeld staan. Beeld- en opgemaakte ondertitels houden hun eigen positie. Ook onder Stijl in het ondertitelmenu van de speler.",
+   "settings.playback.subtitle_color.copy": "De kleur van ondertiteltekst. Opgemaakte ondertitels houden hun eigen kleuren en witte tekst daarin volgt de keuze; beeldondertitels nooit. De grijstinten maken alle ondertitels donkerder. Ook onder Kleur in het ondertitelmenu van de speler.",
+@@ -402,5 +402,7 @@
+   "settings.audio.group_subtitles": "Ondertitels",
+   "settings.audio.group_look": "Uiterlijk",
+   "settings.playback.overridden_value": "Overschreven",
+-  "settings.audio.page_copy": "Taalvoorkeuren voor audio en ondertitels worden gesynchroniseerd met je Plex-account. Afspeelinstellingen horen bij elk profiel."
++  "settings.audio.page_copy": "Taalvoorkeuren voor audio en ondertitels worden gesynchroniseerd met je Plex-account. Afspeelinstellingen horen bij elk profiel.",
++  "settings.playback.force_direct_stream": "Forceer Direct Stream (geavanceerd)",
++  "settings.playback.force_direct_stream.short": "Stream forceren"
+ }
+--- a/locales/pl/settings.json
++++ b/locales/pl/settings.json
+@@ -203,7 +203,7 @@
+   "settings.playback.copy_profile_forced": "Ustawienia odtwarzania profilu {profile}.",
+   "settings.playback.unseated": "Wybierz profil, aby to zmienić",
+   "settings.playback.quality.copy": "Najwyższa jakość odtwarzania. Twój serwer Plex konwertuje większe pliki, aby zmieścić się w tym limicie. Dostępna też w menu „Więcej” odtwarzacza.",
+-  "settings.playback.direct_play.copy": "Auto odtwarza oryginalny plik, jeśli telewizor go obsługuje; w przeciwnym razie Twój serwer Plex go konwertuje. Wyłączony zawsze wymaga konwersji. Wymuszony pomija wszystkie kontrole — tylko do diagnozowania problemów.",
++  "settings.playback.direct_play.copy": "Auto wybiera najlepszy zgodny sposób odtwarzania. Wymuś Direct Play próbuje odtworzyć oryginalny plik bez polegania na wyniku testu zgodności. Wymuś Direct Stream prosi Plex o skopiowanie oryginalnego obrazu do nowego kontenera i konwertowanie dźwięku tylko w razie potrzeby. Wyłączony wyłącza Direct Play, ale nadal pozwala na zgodne kopiowanie strumienia.",
+   "settings.playback.subtitle_size.copy": "Rozmiar tekstu napisów. Napisy obrazkowe i z formatowaniem zachowują własny rozmiar. Dostępny też w sekcji „Styl” menu „Napisy” odtwarzacza.",
+   "settings.playback.subtitle_position.copy": "Wysokość napisów na obrazie. Napisy obrazkowe i z formatowaniem zachowują własne położenie. Dostępna też w sekcji „Styl” menu „Napisy” odtwarzacza.",
+   "settings.playback.subtitle_color.copy": "Kolor tekstu napisów. Napisy z formatowaniem mają własne kolory, ale biały tekst przyjmuje wybrany; obrazkowe nigdy. Szarości przyciemniają wszystkie. Też w sekcji „Kolor” menu „Napisy” odtwarzacza.",
+@@ -408,5 +408,7 @@
+   "settings.audio.group_subtitles": "Napisy",
+   "settings.audio.group_look": "Wygląd",
+   "settings.playback.overridden_value": "Nadpisana",
+-  "settings.audio.page_copy": "Preferencje języka dźwięku i napisów synchronizują się z kontem Plex. Ustawienia odtwarzania należą do każdego profilu."
++  "settings.audio.page_copy": "Preferencje języka dźwięku i napisów synchronizują się z kontem Plex. Ustawienia odtwarzania należą do każdego profilu.",
++  "settings.playback.force_direct_stream": "Wymuś Direct Stream (zaawansowane)",
++  "settings.playback.force_direct_stream.short": "Wymuś strumień"
+ }
+--- a/locales/pt/settings.json
++++ b/locales/pt/settings.json
+@@ -196,7 +196,7 @@
+   "settings.playback.copy_profile_forced": "Definições de reprodução do perfil {profile}.",
+   "settings.playback.unseated": "Escolha um perfil para alterar isto",
+   "settings.playback.quality.copy": "A qualidade máxima a que um vídeo é reproduzido. Os ficheiros maiores são convertidos pelo seu servidor Plex para caberem. Também disponível no menu Mais do leitor.",
+-  "settings.playback.direct_play.copy": "Automático reproduz o ficheiro original quando este televisor consegue; caso contrário, o seu servidor Plex converte-o. Desativado converte sempre. Forçar ignora todas as verificações: só para resolução de problemas.",
++  "settings.playback.direct_play.copy": "Automático escolhe a melhor opção compatível. Forçar Direct Play tenta reproduzir o ficheiro original sem confiar no resultado da verificação de compatibilidade. Forçar Direct Stream pede ao Plex que copie o vídeo original para um novo contentor e converta o áudio apenas quando necessário. Desativado desliga o Direct Play, mas continua a permitir a cópia de um fluxo compatível.",
+   "settings.playback.subtitle_size.copy": "O tamanho do texto das legendas. As legendas em imagem e com estilo mantêm o seu próprio tamanho. Também em Estilo, no menu Legendas do leitor.",
+   "settings.playback.subtitle_position.copy": "A altura a que as legendas ficam na imagem. As legendas em imagem e com estilo mantêm a sua própria posição. Também em Estilo, no menu Legendas do leitor.",
+   "settings.playback.subtitle_color.copy": "A cor do texto das legendas. As legendas com estilo mantêm as suas cores e o texto branco nelas segue a escolha; as legendas em imagem nunca. Os cinzentos escurecem todas as legendas. Também em Cor, no menu Legendas do leitor.",
+@@ -405,5 +405,7 @@
+   "settings.audio.group_subtitles": "Legendas",
+   "settings.audio.group_look": "Aspeto",
+   "settings.playback.overridden_value": "Substituída",
+-  "settings.audio.page_copy": "As preferências de idioma de áudio e legendas sincronizam com a sua conta Plex. As definições de reprodução pertencem a cada perfil."
++  "settings.audio.page_copy": "As preferências de idioma de áudio e legendas sincronizam com a sua conta Plex. As definições de reprodução pertencem a cada perfil.",
++  "settings.playback.force_direct_stream": "Forçar Direct Stream (avançado)",
++  "settings.playback.force_direct_stream.short": "Forçar fluxo"
+ }
+--- a/locales/ru/settings.json
++++ b/locales/ru/settings.json
+@@ -203,7 +203,7 @@
+   "settings.playback.copy_profile_forced": "Настройки воспроизведения профиля {profile}.",
+   "settings.playback.unseated": "Выберите профиль для изменения",
+   "settings.playback.quality.copy": "Максимальное качество воспроизведения видео. Сервер Plex преобразует файлы, превышающие этот предел. Также доступно в меню «Ещё» плеера.",
+-  "settings.playback.direct_play.copy": "«Авто»: исходный файл, если телевизор его поддерживает; иначе сервер Plex преобразует поток. «Отключено»: всегда преобразование. «Принудительно»: без проверок, только для диагностики.",
++  "settings.playback.direct_play.copy": "Авто выбирает лучший совместимый способ воспроизведения. Принудительный Direct Play пытается воспроизвести исходный файл, не полагаясь на результат проверки совместимости. Принудительный Direct Stream просит Plex скопировать исходное видео в новый контейнер и преобразовывать аудио только при необходимости. Отключено выключает Direct Play, но по-прежнему разрешает совместимое копирование потока.",
+   "settings.playback.subtitle_size.copy": "Размер текста субтитров. Графические субтитры и субтитры с оформлением сохраняют свой размер. Также доступно в разделе «Оформление» меню субтитров плеера.",
+   "settings.playback.subtitle_position.copy": "Высота расположения субтитров на экране. Графические субтитры и субтитры с оформлением сохраняют своё положение. Также доступно в разделе «Оформление» меню субтитров плеера.",
+   "settings.playback.subtitle_color.copy": "Цвет текста субтитров. Субтитры с оформлением сохраняют свои цвета, а белый текст в них следует выбору; графические субтитры — никогда. Серые варианты затемняют все субтитры. Также доступно в разделе «Цвет» меню субтитров плеера.",
+@@ -408,5 +408,7 @@
+   "settings.audio.group_subtitles": "Субтитры",
+   "settings.audio.group_look": "Внешний вид",
+   "settings.playback.overridden_value": "Переопределено",
+-  "settings.audio.page_copy": "Языковые предпочтения для звука и субтитров синхронизируются с аккаунтом Plex. Настройки воспроизведения относятся к каждому профилю."
++  "settings.audio.page_copy": "Языковые предпочтения для звука и субтитров синхронизируются с аккаунтом Plex. Настройки воспроизведения относятся к каждому профилю.",
++  "settings.playback.force_direct_stream": "Принудительный Direct Stream (дополнительно)",
++  "settings.playback.force_direct_stream.short": "Принудительный поток"
+ }
+--- a/rust-modules/appkit/src/player_hud/tests.rs
++++ b/rust-modules/appkit/src/player_hud/tests.rs
+@@ -912,8 +912,8 @@
+ }
+ 
+ /// **Say it once.** Under Force the reason IS the route's verdict (what happened and why), no
+-/// note repeats it, the row is *Switch to Auto and play* · *Back* (no *Details*), and the
+-/// support facts are the dim footer — which the draw really paints, below the row.
++/// note repeats it, and a deterministic failure offers only *Back* — never a prompt to switch
++/// the user's playback mode to Auto. Support facts remain in the dim footer.
+ #[test]
+ fn the_forced_readout_says_what_and_why_once_and_draws_the_diagnostics_as_the_footer() {
+     use plx_media::player::FailureAction as A;
+@@ -922,7 +922,7 @@
+     let r = readout_of(&e);
+     assert_eq!(r.reason(), verdict.as_str());
+     assert_eq!(r.note(), None, "the verdict already names the cause");
+-    assert_eq!(r.actions(), &[A::PlayAutomatically, A::Back]);
++    assert_eq!(r.actions(), &[A::Back]);
+     assert_eq!(r.footer(), "0.7.0 · webOS 4.5 · code");
+     let log = plx_ui::draw_census::capture(|| {
+         r.draw(plx_ui::Painter::recording(), 0, &plx_ui::fixture::FixtureMeasure);
+@@ -958,8 +958,9 @@
+     use plx_ui::fit::HEADROOM;
+     use plx_platform::i18n::{language_on_this_thread_for_test};
+     use plx_media::player::FailureAction as A;
+-    let rows: [&[A]; 3] = [
+-        &[A::PlayAutomatically, A::TryAgain, A::Back],
++    let rows: [&[A]; 4] = [
++        &[A::Back],
++        &[A::TryAgain, A::Back],
+         &[A::TryAgain, A::ChangeQuality, A::Back],
+         &[A::Repair, A::Back],
+     ];
+--- a/rust-modules/appkit/src/track_menu.rs
++++ b/rust-modules/appkit/src/track_menu.rs
+@@ -4462,8 +4462,8 @@
+ 
+     /// **A surround track the app decodes says it plays in stereo** (Auto's very last rung, which put DTS
+     /// in force on a set whose pipeline refused it): the descriptor alone ("DTS 5.1") would promise a
+-    /// layout the downmix does not keep. Force Direct Play never takes a surround track down, so it says
+-    /// nothing of the kind there. A stereo track, a track the set decodes itself and a codec nothing
++    /// layout the downmix does not keep. Force Direct Play attempts the source but never takes a surround
++    /// track down in the app, so it says nothing of the kind there. A stereo track, a track the set decodes itself and a codec nothing
+     /// enabled say nothing extra, and the server mark outranks it.
+     #[test]
+     fn an_app_decoded_surround_track_says_it_plays_in_stereo() {
+@@ -4483,12 +4483,11 @@
+         plx_media::route::begin_attempt_for_test(&mut ps, rung.clone());
+         assert_eq!(audio_sub_line(&ps, "DTS 5.1".into(), &dts(6)), "DTS 5.1 \u{b7} played in stereo");
+         assert_eq!(audio_sub_line(&ps, "DTS 2.0".into(), &dts(2)), "DTS 2.0", "a stereo track is not a downmix");
+-        // Force Direct Play refuses a surround track the set cannot decode instead of mixing it down, even
+-        // with the codec in force: no mark, because nothing plays it.
++        // Force Direct Play still attempts this source, but never mixes it down in the app: no stereo mark.
+         plx_media::route::set_direct_play_mode_for_test(&mut ps, plx_media::route::DirectPlayMode::Forced);
+-        assert_eq!(audio_sub_line(&ps, "DTS 5.1".into(), &dts(6)), "DTS 5.1", "Forced: no downmix, so no mark");
++        assert_eq!(audio_sub_line(&ps, "DTS 5.1".into(), &dts(6)), "DTS 5.1", "Forced: no app downmix, so no mark");
+         plx_media::route::begin_attempt_for_test(&mut ps, measured.clone());
+-        assert_eq!(audio_sub_line(&ps, "DTS 5.1".into(), &dts(6)), "DTS 5.1", "Forced on a measured set: the refusal, no mark");
++        assert_eq!(audio_sub_line(&ps, "DTS 5.1".into(), &dts(6)), "DTS 5.1", "Forced on a measured set: no app downmix, no mark");
+         let truehd = metadata::Stream { codec: "truehd".into(), channels: 8, sampling_rate: 48_000, ..Default::default() };
+         assert_eq!(audio_sub_line(&ps, "Dolby TrueHD 7.1".into(), &truehd), "Dolby TrueHD 7.1", "unmeasured: not decoded here");
+         let native = std::sync::Arc::new(plx_platform::devcaps::Caps {
+--- a/rust-modules/media/src/player/mod.rs
++++ b/rust-modules/media/src/player/mod.rs
+@@ -1058,9 +1058,9 @@
+ /// which of these a failure offers.
+ #[derive(Clone, Copy, PartialEq, Eq, Debug)]
+ pub enum FailureAction {
+-    /// Set the Direct Play preference back to Auto (the value Settings writes, persisted) and
+-    /// resolve the same item again at the same position. The fix for every failure under Force
+-    /// Direct Play: Force is what switched the automatic fallback off.
++    /// Set the Direct Play preference back to Auto and resolve the same item again at the same
++    /// position. Kept for explicit user-initiated retry flows; forced playback failures no longer
++    /// offer this action automatically.
+     PlayAutomatically,
+     /// Resolve the same item again, unchanged — worth offering only where the failure can be
+     /// transient (the stream stopped, the pipeline never answered, no cause was reported).
+@@ -1095,14 +1095,12 @@
+ /// **The rule: offer an action only if it can change the outcome under the current settings.**
+ /// `Back` is always last, because leaving always does something. In particular:
+ ///
+-/// * Under Force Direct Play NO quality rung can help — Force requests the original whatever rung
+-///   is picked — so [`ChangeQuality`](FailureAction::ChangeQuality) is never offered there, and
+-///   [`PlayAutomatically`](FailureAction::PlayAutomatically) is, because it is the one change that
+-///   re-enables the fallback.
+-/// * A deterministic refusal (the server's `/decision`, the TV refusing the Load declaration) gets
+-///   no [`TryAgain`](FailureAction::TryAgain): the same request gets the same answer. A different
+-///   rung is a different request, so the ladder stays where a transcode or a direct play could
+-///   succeed instead.
++/// * Under a forced playback mode, no quality rung can change the requested route, so
++///   [`ChangeQuality`](FailureAction::ChangeQuality) is not offered. Forced failures never offer
++///   the old switch-back-to-Auto action; transient transport/load failures may be retried in the
++///   same mode.
++/// * A deterministic refusal gets no [`TryAgain`](FailureAction::TryAgain): the same request gets
++///   the same answer. Retry is reserved for failures that may be transient.
+ /// * A file with no video track and an unrepairable sandbox get nothing but *Back*.
+ pub fn failure_actions(kind: FailureKind, cx: FailureContext) -> Vec<FailureAction> {
+     use FailureAction as A;
+@@ -1124,11 +1122,11 @@
+         K::NoVideoTrack => {}
+         K::ServerStopped => {}
+         _ if cx.forced => {
+-            if cx.can_retry {
+-                v.push(A::PlayAutomatically);
+-                if transient {
+-                    v.push(A::TryAgain);
+-                }
++            // Force Direct Play is an explicit best-effort request. Do not turn a failure into the
++            // old "switch back to Auto" prompt; that would undo the very override the viewer chose.
++            // A transient transport/load failure can still be retried without changing the mode.
++            if cx.can_retry && transient {
++                v.push(A::TryAgain);
+             }
+         }
+         // Only reachable under Force (`with_forced_playback_context`); without it there is no
+@@ -3155,8 +3153,8 @@
+             assert_eq!(forced.kind, normal.kind);
+             assert_eq!(forced.readout, normal.readout);
+             assert!(forced.detail.contains("Force Direct Play is on"));
+-            // The remedy is the read-out's own button now (`FailureAction::PlayAutomatically`),
+-            // so the sentence says what happened and why, and no longer points into Settings.
++            // The forced attempt is not rewritten into an Auto suggestion. The sentence explains
++            // the failure, while the read-out offers only a retry for transient causes or Back.
+             assert!(!forced.detail.contains("Settings"), "{}", forced.detail);
+             assert!(!forced.no_pass);
+             let ordinary = with_forced_playback_context(normal, false);
+@@ -3236,18 +3234,19 @@
+         assert_eq!(classes.len(), table.len(), "two causes share one wire class");
+     }
+ 
+-    /// **The owner's bug**: under Force Direct Play the read-out offered the Quality ladder, whose
+-    /// every rung Force overrides. The fix is the one change that re-enables the fallback.
++    /// Force Direct Play remains a best-effort mode after a failure. The read-out must not undo the
++    /// user's choice by offering "Switch to Auto"; forced deterministic refusals offer only Back.
+     #[test]
+-    fn forced_direct_play_offers_the_fix_and_never_the_quality_ladder() {
++    fn forced_direct_play_never_offers_switch_to_auto_or_the_quality_ladder() {
++        use FailureAction as A;
+         let cx = FailureContext { forced: true, can_retry: true, repair_idle: true };
+         let row = failure_actions(FailureKind::PlaybackPolicy, cx);
+-        assert_eq!(row.first(), Some(&FailureAction::PlayAutomatically));
+-        assert!(!row.contains(&FailureAction::ChangeQuality), "{row:?}");
+-        assert!(!row.contains(&FailureAction::TryAgain), "the same request gets the same refusal: {row:?}");
+-        // the owner's chosen read-out: the fix and Back — the support facts are the footer, never
+-        // a control of their own
+-        assert_eq!(row, [FailureAction::PlayAutomatically, FailureAction::Back]);
++        assert_eq!(row, [A::Back]);
++        assert!(!row.contains(&A::PlayAutomatically));
++        assert!(!row.contains(&A::ChangeQuality));
++        assert!(!row.contains(&A::TryAgain), "the same deterministic request gets the same refusal");
++        let transient = failure_actions(FailureKind::PlaybackInterrupted, cx);
++        assert_eq!(transient, [A::TryAgain, A::Back], "transient failures can retry without changing playback mode");
+     }
+ 
+     /// **Offer an action only if it can change the outcome**, over the whole table: no quality
+@@ -3265,9 +3264,8 @@
+             assert_eq!(row.iter().filter(|a| **a == A::Back).count(), 1, "{at}");
+             if cx.forced {
+                 assert!(!row.contains(&A::ChangeQuality), "Force overrides every rung — {at}");
+-            } else {
+-                assert!(!row.contains(&A::PlayAutomatically), "nothing to switch off — {at}");
+             }
++            assert!(!row.contains(&A::PlayAutomatically), "failures never ask the viewer to switch back to Auto — {at}");
+             if !cx.can_retry {
+                 for a in [A::TryAgain, A::ChangeQuality, A::PlayAutomatically] {
+                     assert!(!row.contains(&a), "no request to resolve again — {at}");
+--- a/rust-modules/media/src/route/decision.rs
++++ b/rust-modules/media/src/route/decision.rs
+@@ -4789,6 +4789,7 @@
+             self.subtitle_stream_id,
+             plx_plex::plex::EncodeContract {
+                 remux: false,
++                force_direct_stream: false,
+                 no_video_copy: true,
+                 ceiling: Some(rung.ceiling()),
+                 delivery: plx_plex::plex::TranscodeDelivery::FixedHls {
+@@ -7524,7 +7525,7 @@
+         for channels in [3, 6, 8, 0] {
+             assert_eq!(shape(&measured, true, channels), None, "Forced, {channels} channels: no downmix, the refusal reads out");
+         }
+-        assert_eq!(shape(&Caps::assumed(), true, 2), None, "Forced, no policy: native (and the planner refuses it first)");
++        assert_eq!(shape(&Caps::assumed(), true, 2), None, "Forced, no policy: this is not app-decoded PCM; the planner still attempts the original stream");
+         assert_eq!(shape(&native_row, true, 6), None, "Forced on a set that decodes DTS keeps doing so");
+         assert_eq!(shape(&native_row, false, 6), None);
+         let in_force = native_row.clone().with_app_lossy_for("dts");
+@@ -9159,11 +9160,10 @@
+ /// your server" mark: a track the TV cannot decode or load (`audio_direct_plays_with`: codec,
+ /// channel and sample-rate limits, the same capability answer the planner and the profile use)
+ /// plays through the server's remux or re-encode with its audio converted. Not under Forced Direct
+-/// Play, where an unplayable track is refused instead of converted, so nothing is converted there.
+-/// Reads the ATTEMPT (`ps`): the mode and the capability value this playback was requested with,
+-/// the ones `commit_audio_selection` uses, so a combination the install has learned the pipeline
+-/// refuses reads as converted, as the attempt converts it. A setting changed mid-playback moves the
+-/// mark at the next request, not before.
++/// Play, which attempts the original Part and never asks the server to convert its audio; a track
++/// the player rejects may therefore be silent. Reads the ATTEMPT (`ps`): the mode and capability
++/// value this playback was requested with, the ones `commit_audio_selection` uses. A setting changed
++/// mid-playback moves the mark at the next request, not before.
+ pub fn audio_converted_by_server(ps: &PlaybackSession, codec: &str, channels: i64, sample_rate: i64) -> bool {
+     ps.direct_play_mode != DirectPlayMode::Forced && !audio_track_direct_plays(ps, codec, channels, sample_rate)
+ }
+@@ -10019,10 +10019,10 @@
+     // asks. With no stored row in force it is the boot `Arc` itself: one `peek()`, no clone.
+     let caps = plx_platform::devcaps::start_caps(&plx_plex::plex::session::peek().applied_refusals());
+     if mode == DirectPlayMode::Forced {
+-        return (!part.is_empty() && part_is_streamable(part)
+-            && video_feed_supported(vcodec, presentation, &caps)
+-            && d.audio.iter().any(|a| audio_direct_plays_with(&caps, mode, &a.codec, a.channels, a.sampling_rate)))
+-            .then_some(Preview::DirectPlay);
++        // This read-out describes the forced action, not an ordinary compatibility prediction:
++        // if a Part exists, Force Direct Play will hand it to the player regardless of the known
++        // container, codec or audio limitations. The TV may reject it after the attempt begins.
++        return (!part.is_empty()).then_some(Preview::DirectPlay);
+     }
+     let p = playback_preview_with_audio(
+         &caps,
+@@ -11772,17 +11772,19 @@
+         && ps.cur_contract.ceiling.is_none()
+         && ps.cur_contract.audio.any()
+         && want_live(ps).any();
+-    if keep_enhanced {
+-        return enhanced_remux_contract(want_live(ps), matches!(route, Some(EnhancementRoute::Burn)));
+-    }
+-    if plain_rebuild_is_remux(ps) {
++    let mut contract = if keep_enhanced {
++        enhanced_remux_contract(want_live(ps), matches!(route, Some(EnhancementRoute::Burn)))
++    } else if plain_rebuild_is_remux(ps) {
+         // Not the enhancement's remux (`NONE`, on purpose): the Legacy fallback contract is built
+         // before a refusal is known, so carrying the Boost/Normalize params here would repeat the
+         // ask the server just refused and reject the track pick itself. Wanted-and-offered
+         // enhancement is already `enhancement_step`'s job.
+-        return enhanced_remux_contract(plx_plex::plex::AudioEnhancements::NONE, false);
+-    }
+-    re_encode_contract(ps, cur_delivery(ps), cur_ceiling(ps))
++        enhanced_remux_contract(plx_plex::plex::AudioEnhancements::NONE, false)
++    } else {
++        re_encode_contract(ps, cur_delivery(ps), cur_ceiling(ps))
++    };
++    contract.force_direct_stream = ps.direct_play_mode == DirectPlayMode::ForceDirectStream && contract.remux;
++    contract
+ }
+ 
+ /// The contract of a video conversion ([`VideoLane::Encode`], [`VideoLane::Both`]): a re-encode of
+@@ -11820,6 +11822,7 @@
+ ) -> plx_plex::plex::EncodeContract {
+     plx_plex::plex::EncodeContract {
+         remux: false,
++        force_direct_stream: false,
+         delivery,
+         no_video_copy: is_no_video_copy(ps),
+         ceiling,
+@@ -11850,7 +11853,7 @@
+ /// copyable. [`plain_rebuild_is_remux`] adds the subtitle term; [`side_subs_allowed`] adds who
+ /// draws it.
+ fn original_remux_shape(ps: &PlaybackSession) -> bool {
+-    enhancement_quality()
++    (ps.direct_play_mode == DirectPlayMode::ForceDirectStream || enhancement_quality())
+         && ps.auto_original.is_some()
+         && ps.cur_contract.ceiling.is_none()
+         && cur_delivery(ps) == plx_plex::plex::TranscodeDelivery::ProgressiveMkv
+@@ -12711,6 +12714,7 @@
+ ) -> plx_plex::plex::EncodeContract {
+     plx_plex::plex::EncodeContract {
+         remux: !force_burn,
++        force_direct_stream: false,
+         delivery: plx_plex::plex::TranscodeDelivery::ProgressiveMkv,
+         no_video_copy: false,
+         ceiling: None,
+@@ -12749,7 +12753,9 @@
+     // need a rebuild: turning off a burned subtitle must drop the route from Burn back to a plain
+     // enhanced remux (M7), which `want == applied` alone would miss.
+     if want.any() && (want != applied || want_burn != applied_burn) {
+-        return EnhancementStep::Remux(enhanced_remux_contract(want, want_burn));
++        let mut contract = enhanced_remux_contract(want, want_burn);
++        contract.force_direct_stream = ps.direct_play_mode == DirectPlayMode::ForceDirectStream && contract.remux;
++        return EnhancementStep::Remux(contract);
+     }
+     if applied.any() && !want.any() {
+         return match ps.auto_original.as_ref() {
+@@ -12758,10 +12764,14 @@
+             }
+             // An embedded subtitle still on screen is kept by the plain burn, never dropped by a
+             // plain remux (which cannot carry it, M4/M7).
+-            Some(_) => EnhancementStep::Remux(enhanced_remux_contract(
+-                plx_plex::plex::AudioEnhancements::NONE,
+-                subtitle_effect_of(ps) == SubtitleEffect::Embedded,
+-            )),
++            Some(_) => {
++                let mut contract = enhanced_remux_contract(
++                    plx_plex::plex::AudioEnhancements::NONE,
++                    subtitle_effect_of(ps) == SubtitleEffect::Embedded,
++                );
++                contract.force_direct_stream = ps.direct_play_mode == DirectPlayMode::ForceDirectStream && contract.remux;
++                EnhancementStep::Remux(contract)
++            }
+             None => EnhancementStep::NotInvolved,
+         };
+     }
+@@ -13450,6 +13460,7 @@
+     };
+     ps.cur_contract = plx_plex::plex::EncodeContract {
+         remux: matches!(route.remux, Some(true)) && !(route.applied_burn && route.applied.any()),
++        force_direct_stream: false,
+         delivery: plx_plex::plex::TranscodeDelivery::ProgressiveMkv,
+         no_video_copy: false,
+         ceiling: route.rung.map(|r| r.ceiling()),
+@@ -13516,14 +13527,15 @@
+ 
+ /// Commit an audio-track pick: NATIVE switch (feed the chosen stream from the same direct-play
+ /// file — no transcode, keeps 4K HEVC) when the item direct-plays AND the target codec is
+-/// direct-playable; else a server re-transcode with that stream selected. `audio.ordinal` is the
++/// direct-playable, or whenever Force Direct Play asks us to try regardless; else a server
++/// re-transcode with that stream selected. `audio.ordinal` is the
+ /// CONTAINER audio ordinal (the menu converts its row via metadata::audio_ordinal); `audio` itself
+ /// is the frozen `CarriedAudio` snapshot (issue #266) the menu built via `CarriedAudio::from_stream`.
+ ///
+-/// **Returns whether the route accepted the pick**, which is what the track memory is written on: it
+-/// is `false` only for the Forced refusal (the pick is not played and the verdict says so). A pick
+-/// deferred behind a pending Original handoff, or one the enhancement reconcile re-routes, is
+-/// accepted.
++/// **Returns whether the route accepted the pick**, which is what the track memory is written on.
++/// A pick deferred behind a pending Original handoff, or one the enhancement reconcile re-routes,
++/// is accepted. Under Force Direct Play even an unsupported codec is attempted natively; the
++/// player may reject it after the switch begins.
+ ///
+ /// **While the subtitle mode is Forced only the pick also re-points it** (FO): the forced
+ /// track in the language of the audio just chosen is committed as a derived selection
+@@ -13546,16 +13558,6 @@
+ 
+ /// The route half of [`commit_audio_selection`]: which way the pick reloads, and what it displaces.
+ fn commit_audio_route(ps: &mut PlaybackSession, audio: CarriedAudio) -> bool {
+-    if forced_direct_play(ps) && !audio_track_direct_plays(ps, &audio.codec, audio.channels, audio.sample_rate) {
+-        let friendly = plx_data::metadata::friendly_codec(&audio.codec);
+-        crate::player::log(&format!(
+-            "playback_policy: Force Direct Play refused audio codec {} ({friendly})", audio.codec
+-        ));
+-        ps.play_verdict = Some(PlayVerdict::Forced(ForcedFailure::AudioNeedsConversion {
+-            codec: friendly,
+-        }));
+-        return false;
+-    }
+     if original_recovery_pending() {
+         if let Some(pending) = PLAYER_CONTROL
+             .lock()
+@@ -13575,7 +13577,11 @@
+     // A standing Burn is wire-shaped `Other`, but it is an Original-family route: the pick must
+     // retarget the candidate the release returns to, exactly as on a remux.
+     let family = enhancement_family(ps);
+-    let direct_plays = audio_track_direct_plays(ps, &audio.codec, audio.channels, audio.sample_rate);
++    // Force Direct Play is an explicit best-effort request for the original Part. A track pick
++    // must keep that contract too: try the selected stream natively and let the player accept or
++    // reject it, rather than showing the old preflight conversion prompt or starting a server encode.
++    let direct_plays = forced_direct_play(ps)
++        || audio_track_direct_plays(ps, &audio.codec, audio.channels, audio.sample_rate);
+     match family {
+         // The recovery declaration captures one exact source/audio pairing. Once the user changes
+         // that pairing while HLS is live, do not later resurrect the old track behind their back.
+--- a/rust-modules/media/src/route/decision_direct_play_mode_tests.rs
++++ b/rust-modules/media/src/route/decision_direct_play_mode_tests.rs
+@@ -16,6 +16,9 @@
+             assert_eq!(disabled.remux, ordinary.remux);
+             let forced = direct_play_policy(DirectPlayMode::Forced, ordinary);
+             assert!(forced.direct_play && !forced.remux);
++            let force_stream = direct_play_policy(DirectPlayMode::ForceDirectStream, ordinary);
++            assert!(!force_stream.direct_play && force_stream.remux,
++                "Force Direct Stream overrides the ordinary quality/link remux gate");
+         }
+     }
+ }
+@@ -32,11 +35,11 @@
+     restore_quality(Quality::P480);
+     restore_direct_play_mode(DirectPlayMode::Forced);
+     let mut env = ResolveEnv::snapshot(&ps, plx_data::stores::metadata::MetadataStore::default().view(), sid, "rk-4k");
+-    let mut item = fourk_item(sid, vec![eac3_track()]);
++    let mut item = fourk_item(sid, vec![opus_track()]);
+     item.width = 7680;
+     item.height = 4320;
+     env.cached_item = Some(item);
+-    let plan = build_stream(&plx_base::task::OffFrame::for_test(), "rk-4k", "/library/parts/36013/1/file.mkv", "hevc", "eac3", &env);
++    let plan = build_stream(&plx_base::task::OffFrame::for_test(), "rk-4k", "/library/parts/36013/1/file.mkv", "av1", "opus", &env);
+     let requests = rx.recv_timeout(Duration::from_secs(15)).unwrap();
+     server.join().unwrap();
+     assert!(plan.url.contains("/library/parts/36013/"));
+@@ -46,6 +49,8 @@
+     let decision = requests.iter().find(|r| r.contains("/decision?")).unwrap();
+     assert_eq!(query_param(decision, "directPlay"), Some("1"));
+     assert_eq!(query_param(decision, "directStream"), Some("0"));
++    assert!(decision.contains("videoCodec%3Dh264%2Chevc%2Cvp9%2Cav1"), "the forced profile advertises AV1: {decision}");
++    assert!(decision.contains("audioCodec%3Daac%2Cac3%2Ceac3%2Copus"), "the forced profile attempts Opus: {decision}");
+     assert!(!requests.iter().any(|r| r.contains("start.") || r.starts_with("PUT ")));
+     assert_eq!(quality(), Quality::P480, "Force must retain the saved ceiling");
+     restore_quality(Quality::Original);
+@@ -55,7 +60,7 @@
+ 
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn force_server_refusal_or_missing_mde_never_attempts_conversion() {
++fn force_server_refusal_or_missing_mde_still_attempts_the_original_part() {
+     let mut ps = PlaybackSession::IDLE;
+     let _g = fresh_registry(&mut ps);
+     assert!(plx_net::net::global_init());
+@@ -68,14 +73,55 @@
+         let plan = build_stream(&plx_base::task::OffFrame::for_test(), "rk-4k", "/library/parts/36013/1/file.mkv", "hevc", "eac3", &env);
+         let requests = rx.recv_timeout(Duration::from_secs(15)).unwrap();
+         server.join().unwrap();
+-        assert!(plan.url.is_empty() && plan.tsession.is_empty());
+-        assert!(plan.verdict.as_ref().unwrap().text().contains("Force Direct Play is on"));
++        assert!(plan.url.contains("/library/parts/36013/1/file.mkv"), "Force ignores the MDE compatibility refusal");
++        assert!(plan.tsession.is_empty());
++        assert!(plan.verdict.is_none());
+         assert_eq!(requests.iter().filter(|r| r.contains("/decision?")).count(), 1);
+         assert!(!requests.iter().any(|r| r.starts_with("PUT ") || r.contains("start.")));
+         plx_plex::plex::reset_servers_for_test();
+     }
+ }
+ 
++fn opus_track() -> plx_data::metadata::Stream {
++    plx_data::metadata::Stream {
++        id: 36015,
++        index: 2,
++        lang_code: "eng".into(),
++        codec: "opus".into(),
++        channels: 2,
++        sampling_rate: 48_000,
++        default: true,
++        selected: true,
++        ..Default::default()
++    }
++}
++
++#[test]
++#[cfg(feature = "devtriggers")]
++fn force_direct_stream_remuxes_av1_video_and_allows_opus_audio_conversion() {
++    let mut ps = PlaybackSession::IDLE;
++    let _g = fresh_registry(&mut ps);
++    assert!(plx_net::net::global_init());
++    let (port, rx, server) = plan_pms(3, MDE_TRANSCODE_COPY);
++    let sid = plx_plex::plex::register_for_test("forced-stream", "127.0.0.1", port, "token", "forced-stream-client");
++    let mut env = ResolveEnv::snapshot(&ps, plx_data::stores::metadata::MetadataStore::default().view(), sid, "rk-4k");
++    env.direct_play_mode = DirectPlayMode::ForceDirectStream;
++    env.cached_item = Some(fourk_item(sid, vec![opus_track()]));
++    let plan = build_stream(&plx_base::task::OffFrame::for_test(), "rk-4k", "/library/parts/36013/1/file.mkv", "av1", "opus", &env);
++    let requests = rx.recv_timeout(Duration::from_secs(15)).unwrap();
++    server.join().unwrap();
++    assert!(plan.contract.remux && plan.contract.force_direct_stream, "the route must keep the explicit force-copy contract: {:?}", plan.contract);
++    assert!(plan.url.contains("start.mkv"), "Plex remux path: {}", plan.url);
++    let decision = requests.iter().find(|r| r.contains("/decision?")).expect("remux decision");
++    assert!(decision.contains("directPlay=0"), "{decision}");
++    assert!(decision.contains("directStream=1"), "{decision}");
++    assert!(decision.contains("directStreamAudio=1"), "{decision}");
++    assert!(decision.contains("videoCodec%3Dhevc%2Ch264%2Cvp9%2Cav1"), "AV1 is offered as a copy lane: {decision}");
++    assert!(decision.contains("video.width%26value%3D8192") && decision.contains("video.height%26value%3D8192"), "{decision}");
++    assert!(!decision.contains("scopeName=av1"), "no device-row cap on AV1 copy: {decision}");
++    plx_plex::plex::reset_servers_for_test();
++}
++
+ #[test]
+ #[cfg(feature = "devtriggers")]
+ fn disabling_direct_play_keeps_codec_preserving_remux() {
+@@ -108,19 +154,19 @@
+     assert!(!audio_track_direct_plays(&ps, "dca", 6, 0), "Force admits DTS only with a table DTS row (assumed caps have none)");
+     assert!(!audio_track_direct_plays(&ps, "truehd", 8, 0));
+     assert!(!audio_track_direct_plays(&ps, "", 0, 0));
+-    assert!(!video_feed_supported("vp9", plx_data::metadata::DvPresentation::NotDv, &plx_platform::devcaps::Caps::assumed()));
++    assert!(video_feed_supported("vp9", plx_data::metadata::DvPresentation::NotDv, &plx_platform::devcaps::Caps::assumed()));
+     let blocked_dv = plx_data::metadata::Dovi { present: true, profile: 5, bl_compat: 0, ..plx_data::metadata::Dovi::NONE }
+         .presentation(false, plx_platform::devcaps::dv::DvCapability::Unsupported, true);
+     assert!(!video_feed_supported("hevc", blocked_dv, &plx_platform::devcaps::Caps::assumed()));
+-    assert!(!video_feed_supported("av1", plx_data::metadata::DvPresentation::NotDv, &plx_platform::devcaps::Caps::assumed()), "Force never feeds AV1 to a set whose table lists no AV1 decoder");
++    assert!(video_feed_supported("av1", plx_data::metadata::DvPresentation::NotDv, &plx_platform::devcaps::Caps::assumed()), "Force is a best-effort attempt beyond decoder-table discovery");
+     assert!(hls_abr_control(&ps).is_none());
+     assert!(auto_original_watch(&ps).is_none());
+     assert!(fallback_auto_to_hls(&mut ps, 1000, 0).is_none());
+     assert!(transcode_seek(&mut ps, 0).is_none());
+     assert!(recover_auto_to_original(&mut ps, 0).is_none());
+-    commit_audio_selection(&mut ps, CarriedAudio { sid: 9, ordinal: 0, codec: "truehd".into(), channels: 8, can_normalize_loudness: false, immersive: false, sample_rate: 0, bit_depth: 0 });
+-    assert!(play_verdict(&ps).unwrap().contains("Force Direct Play is on"));
+-    assert_eq!(cur_audio_sid(&ps), 0, "refusing an unsupported track leaves the current selection intact");
++    assert!(commit_audio_selection(&mut ps, CarriedAudio { sid: 9, ordinal: 0, codec: "truehd".into(), channels: 8, can_normalize_loudness: false, immersive: false, sample_rate: 0, bit_depth: 0 }));
++    assert!(play_verdict(&ps).is_none(), "Force Direct Play accepts the best-effort attempt; the player decides whether TrueHD works");
++    assert_eq!(cur_audio_sid(&ps), 9, "the selected track is retained for the original-Part attempt");
+     restore_direct_play_mode(DirectPlayMode::Auto);
+ }
+ 
+@@ -180,22 +226,21 @@
+     assert_eq!(desired_audio_idx(&ps), -1, "a 96 kHz AAC must not be staged for a native reload");
+     assert!(commit_audio_selection(&mut ps, aac(48_000)));
+     assert_eq!(desired_audio_idx(&ps), 2, "a 48 kHz AAC reloads natively");
+-    // Force Direct Play refuses it, as it refuses a 5.1 FLAC (a 96 kHz stereo one is resampled by the app and plays), rather than failing at the Load
++    // Force Direct Play keeps the user's track and tries it natively even when the ordinary
++    // feed policy would ask the server to convert it. The player may reject it after the switch.
+     ps.direct_play_mode = DirectPlayMode::Forced;
+     restore_direct_play_mode(DirectPlayMode::Forced);
+-    assert!(!commit_audio_selection(&mut ps, aac(96_000)));
+-    assert!(play_verdict(&ps).unwrap().contains("Force Direct Play is on"));
++    assert!(commit_audio_selection(&mut ps, aac(96_000)));
++    assert!(play_verdict(&ps).is_none());
++    assert_eq!(desired_audio_idx(&ps), 2, "the 96 kHz source track is attempted natively");
+     restore_direct_play_mode(DirectPlayMode::Auto);
+     crate::player::reset_route_requests_for_test(&mut ps);
+     crate::player::reset_audio_track(&mut ps);
+ }
+ 
+-/// **A mid-play pick under Force Direct Play accepts a STEREO track the app decodes, and refuses a
+-/// surround one** (owner, 2026-10-28, #1082: the app never mixes a surround source down by default): the
+-/// pick goes through the same `audio_direct_plays_with` the planner uses, so a stereo DTS track on a set
+-/// whose table has no DTS row is staged for a native reload (the app decodes it, nothing is lost) while
+-/// a DTS 5.1 track is refused as it was before the app decoded anything; with no lossy policy both are
+-/// refused (`force_retains_feed_limits_and_session_snapshot_across_retry_and_track_edits`).
++/// A mid-play pick under Force Direct Play is always attempted as a native stream switch, even when
++/// the capability table or the app's stereo decoder cannot establish support. This deliberately
++/// separates the best-effort user override from the ordinary capability facts checked by Auto.
+ #[test]
+ fn a_forced_pick_of_an_app_decodable_track_is_accepted() {
+     let mut ps = PlaybackSession::IDLE;
+@@ -208,9 +253,9 @@
+     restore_direct_play_mode(DirectPlayMode::Forced);
+     crate::player::reset_audio_track(&mut ps);
+     assert!(!audio_track_direct_plays(&ps, "dca", 2, 48_000), "sanity: no DTS row, no policy");
+-    assert!(!commit_audio_selection(&mut ps, dts(2)), "with no policy the pick is refused");
+-    assert!(play_verdict(&ps).is_some());
+-    ps.play_verdict = None;
++    assert!(commit_audio_selection(&mut ps, dts(2)), "Force still attempts the user-picked DTS track");
++    assert!(play_verdict(&ps).is_none());
++    assert_eq!(desired_audio_idx(&ps), 3);
+ 
+     ps.begin_attempt(std::sync::Arc::new(plx_platform::devcaps::Caps {
+         app_lossy: plx_platform::devcaps::AppLossy::Measured,
+@@ -221,12 +266,12 @@
+     assert!(!audio_track_direct_plays(&ps, "dca", 6, 48_000));
+     assert!(!audio_converted_by_server(&ps, "dca", 2, 48_000), "Forced converts nothing");
+     assert!(!audio_track_direct_plays(&ps, "truehd", 2, 48_000), "an unmeasured row stays refused");
+-    assert!(!commit_audio_selection(&mut ps, dts(6)), "a DTS 5.1 pick is refused, not decoded to stereo");
+-    assert!(play_verdict(&ps).is_some());
+-    ps.play_verdict = None;
+-    assert!(commit_audio_selection(&mut ps, dts(2)), "the app decodes a stereo one");
+-    assert!(play_verdict(&ps).is_none(), "{:?}", play_verdict(&ps));
++    assert!(commit_audio_selection(&mut ps, dts(6)), "Force attempts surround DTS too; it does not downmix it");
++    assert!(play_verdict(&ps).is_none());
+     assert_eq!(desired_audio_idx(&ps), 3, "staged for a native reload of its ordinal");
++    assert!(commit_audio_selection(&mut ps, dts(2)), "the stereo track is also attempted natively");
++    assert!(play_verdict(&ps).is_none(), "{:?}", play_verdict(&ps));
++    assert_eq!(desired_audio_idx(&ps), 3);
+     restore_direct_play_mode(DirectPlayMode::Auto);
+     crate::player::reset_route_requests_for_test(&mut ps);
+     crate::player::reset_audio_track(&mut ps);
+--- a/rust-modules/media/src/route/decision_memory.rs
++++ b/rust-modules/media/src/route/decision_memory.rs
+@@ -335,8 +335,9 @@
+ /// **The track menu's audio pick: commit it, and remember it if the route took it.** `memo` is the
+ /// descriptor of the picked row ([`memo_of_audio`](super::super::memo_of_audio)); `None` is a commit that is
+ /// not a viewer's choice and remembers nothing. The write is made only when
+-/// [`commit_audio_selection`] accepted the pick, so the Forced refusal (a track the route will not
+-/// play) is never remembered. Returns whether the route accepted it.
++/// [`commit_audio_selection`] accepted the pick, so a best-effort Force Direct Play selection is
++/// remembered even when the device cannot certify the codec: the original stream is still attempted.
++/// Returns whether the route accepted it.
+ ///
+ /// Automatic picks do NOT come through here: the start-of-play auto-pick, a retry, a rescue and
+ /// Switch to Auto call [`commit_audio_selection`] or build a plan directly, and write no memory.
+--- a/rust-modules/media/src/route/decision_prefs_characterisation_tests.rs
++++ b/rust-modules/media/src/route/decision_prefs_characterisation_tests.rs
+@@ -745,7 +745,7 @@
+     let _g = plx_base::testlock::serial();
+     let _restore = Restore::take();
+ 
+-    for (mode, index) in [(DirectPlayMode::Auto, 0), (DirectPlayMode::Forced, 1), (DirectPlayMode::Disabled, 2)] {
++    for (mode, index) in [(DirectPlayMode::Auto, 0), (DirectPlayMode::Forced, 1), (DirectPlayMode::Disabled, 2), (DirectPlayMode::ForceDirectStream, 3)] {
+         restore_direct_play_mode(mode);
+         assert_eq!(DIRECT_PLAY_MODE.raw(), index, "{mode:?}");
+     }
+--- a/rust-modules/media/src/route/decision_queue_beside_tests.rs
++++ b/rust-modules/media/src/route/decision_queue_beside_tests.rs
+@@ -124,12 +124,11 @@
+     assert_eq!((plan.pq_id.as_str(), plan.pq_item_id.as_str()), ("4242", "9001"), "the queue lands on the success path");
+ }
+ 
+-/// An exit that returns the plan early (here the server's refusal under Force Direct Play) still
+-/// waits for the queue it asked for and lands it, though the queue's answer comes long after the
+-/// refusal was known. A queue left running behind a plan built without it would leave these empty.
++/// A server-side MDE refusal does not block Force Direct Play: the plan still attempts the original
++/// Part, and the queue's delayed answer is joined before the plan returns.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn an_early_exit_still_lands_the_queue() {
++fn a_forced_attempt_still_joins_the_delayed_queue_after_mde_refusal() {
+     let mut ps = PlaybackSession::IDLE;
+     let _g = fresh_registry(&mut ps);
+     assert!(plx_net::net::global_init());
+@@ -139,8 +138,8 @@
+     let waited = started.elapsed();
+     pms.server.join().unwrap();
+     plx_plex::plex::reset_servers_for_test();
+-    assert!(plan.url.is_empty(), "the refusal is an early exit: {}", plan.url);
+-    assert!(plan.verdict.as_ref().is_some_and(|v| v.text().contains("Force Direct Play is on")));
++    assert!(plan.url.contains("/library/parts/36013/"), "Force must try the original Part despite the MDE refusal: {}", plan.url);
++    assert!(plan.verdict.is_none(), "the server's compatibility response is not a preflight refusal: {:?}", plan.verdict);
+     assert!(waited >= Duration::from_millis(350), "build_stream returned after {waited:?}, before the queue answered");
+-    assert_eq!((plan.pq_id.as_str(), plan.pq_item_id.as_str()), ("4242", "9001"), "the queue lands on an early exit too");
++    assert_eq!((plan.pq_id.as_str(), plan.pq_item_id.as_str()), ("4242", "9001"), "the delayed queue result lands alongside the forced attempt");
+ }
+--- a/rust-modules/media/src/route/decision_resolve_route_tests.rs
++++ b/rust-modules/media/src/route/decision_resolve_route_tests.rs
+@@ -2808,12 +2808,11 @@
+     );
+ }
+ 
+-/// The viewer's own pick of a track the TV cannot play is converted by the server, whatever else
+-/// the file offers; and forced direct play, which has no server to convert, refuses it rather than
+-/// playing another track.
++/// The viewer's own pick of a track the TV cannot play is not a reason to block Force Direct Play:
++/// the original Part is attempted and the TV/player may simply produce no audio.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_direct_play_refuses_an_unplayable_session_pick() {
++fn forced_direct_play_attempts_an_unplayable_session_pick() {
+     let (plan, _) = cold_audio_resolve(
+         "cold-forced-session-pick",
+         2,
+@@ -2823,14 +2822,15 @@
+         "ac3",
+         |env, _| { env.direct_play_mode = DirectPlayMode::Forced; env.audio_sid = 2; },
+     );
+-    assert!(matches!(plan.verdict, Some(PlayVerdict::Forced(ForcedFailure::Audio { .. }))), "{:?}", plan.verdict);
++    assert!(plan.verdict.is_none(), "Force must not pre-refuse an unsupported selected audio track: {:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part is attempted: {}", plan.url);
+ }
+ 
+-/// The Force Direct Play audio refusal names the codec it refused, by the one codec->name map: PMS
+-/// spells DTS `dca`, and the read-out must say "DTS" for it, "Dolby TrueHD" for `truehd`.
++/// Force Direct Play does not block the original Part because of an unsupported audio codec.
++/// PMS spells DTS `dca`; TrueHD and DTS are both attempted and may simply produce silent audio.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_audio_refusal_names_the_codec() {
++fn forced_direct_play_attempts_unrecognized_audio_codecs() {
+     for (name, raw, shown) in [("cold-forced-names-dca", "dca", "DTS"), ("cold-forced-names-truehd", "truehd", "Dolby TrueHD")] {
+         let (plan, _) = cold_audio_resolve(
+             name,
+@@ -2841,12 +2841,9 @@
+             "ac3",
+             |env, _| { env.direct_play_mode = DirectPlayMode::Forced; env.audio_sid = 2; },
+         );
+-        let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-            panic!("{raw}: {:?}", plan.verdict);
+-        };
+-        assert_eq!(codec, shown, "{raw}");
+-        let sentence = plan.verdict.as_ref().unwrap().text();
+-        assert!(sentence.contains(shown), "{raw}: {sentence}");
++        assert!(plan.verdict.is_none(), "{raw} must not trigger the Auto fallback prompt: {:?}", plan.verdict);
++        assert!(plan.url.contains("/library/parts/"), "{raw} original Part is attempted: {}", plan.url);
++        let _ = shown; // Retain the codec/display-name pairs as test-case documentation.
+     }
+ }
+ 
+@@ -2907,14 +2904,11 @@
+     assert!(request_with(&requests, "hasMDE=1").iter().all(|l| query_param(l, "audioStreamID") == Some("3")), "{requests:?}");
+ }
+ 
+-/// Force Direct Play with a PMS-spelled `dca` track on a set whose table has no DTS row: refused
+-/// with `ForcedFailure::Audio` and no part URL to Load, not a Load the pipeline cannot decode
+-/// (#584's endless spinner). The test-process caps are `Caps::assumed()`, which lists no DTS and has
+-/// no lossy policy (`AppLossy::Off`), so the app does not decode it either: the same track on a value
+-/// the policy admits DTS on is `forced_resolve_decodes_dts_in_the_app_when_the_set_has_no_dts_row`.
++/// Force Direct Play attempts the original Part even when the capability table has no DTS row.
++/// Audio may be absent, but the up-front compatibility prompt is not shown.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_direct_play_refuses_dca_without_a_dts_row() {
++fn forced_direct_play_attempts_dca_without_a_dts_row() {
+     let (plan, _) = cold_audio_resolve(
+         "cold-forced-dca-no-row",
+         2,
+@@ -2924,19 +2918,12 @@
+         "dca",
+         |env, _| { env.direct_play_mode = DirectPlayMode::Forced; },
+     );
+-    let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-        panic!("{:?}", plan.verdict);
+-    };
+-    assert_eq!(codec, "DTS");
+-    assert!(!plan.url.contains("/library/parts/"), "no part URL may reach the Load: {}", plan.url);
++    assert!(plan.verdict.is_none(), "{:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part must reach the Load: {}", plan.url);
+ }
+ 
+-/// A cold Force Direct Play resolve on a set that ANNOUNCES DTS 5.1 and whose install has watched
+-/// the pipeline refuse it (a stored, applied `dca 6` row), planned from the play start's value
+-/// (`devcaps::start_caps`) the way the app hands it to route. The row narrows DTS to 2 channels and
+-/// leaves the codec announced, so `forced_admits_dts` stays true and only the Forced native ceiling
+-/// refuses it: the case `forced_direct_play_refuses_dca_without_a_dts_row` (no DTS row at all) does
+-/// not reach.
++/// A cold Force Direct Play resolve on a set that announces DTS 5.1 and whose install has watched
++/// the pipeline refuse it (a stored, applied `dca 6` row), planned from the play start's value.
+ #[cfg(feature = "devtriggers")]
+ fn forced_resolve_on_a_learned_dts_refusal(
+     name: &'static str,
+@@ -2990,22 +2977,14 @@
+     )
+ }
+ 
+-/// #1048: under Force Direct Play a refusal the install learned is refused BEFORE the Load, with the
+-/// codec named, not sent to the pipeline that already refused it. The Forced gate reads the
+-/// attempt's start value (`env.caps`), so the row's native ceiling holds although the boot value
+-/// still announces DTS 5.1 and the codec's table row is still there. The fixture's policy is `Off`:
+-/// where the policy admits DTS the app decodes it instead
+-/// (`forced_resolve_decodes_dts_in_the_app_after_a_learned_surround_refusal`).
++/// Force Direct Play remains an attempt even when the install has learned that its audio pipeline
++/// refused this track. The original Part is still handed to the player; audio may be silent.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_direct_play_refuses_a_learned_refusal_before_the_load() {
++fn forced_direct_play_attempts_a_learned_audio_refusal() {
+     let (plan, _) = forced_resolve_on_a_learned_dts_refusal("forced-learned-dts", vec![cold_track(1, "dca", "eng", true, "")]);
+-    let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-        panic!("a learned DTS refusal must refuse under Force Direct Play before the Load, got {:?}", plan.verdict);
+-    };
+-    assert_eq!(codec, "DTS");
+-    assert!(plan.url.is_empty(), "no part URL may reach the Load: {}", plan.url);
+-    assert!(plan.verdict.as_ref().is_some_and(|v| v.text().contains("DTS")), "the read-out names the codec");
++    assert!(plan.verdict.is_none(), "learned audio refusal must not block Force Direct Play: {:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part is still attempted: {}", plan.url);
+ }
+ 
+ /// The same learned refusal with an AC3 sibling: Forced keeps its ladder (a non-commentary,
+@@ -3049,7 +3028,7 @@
+ /// the track is picked, the Part is direct, and nothing refuses it. A 2.0 source is no downmix, so the
+ /// app's decode loses nothing (a surround one is
+ /// `forced_resolve_refuses_a_surround_dts_track_instead_of_mixing_it_down`).
+-/// `forced_direct_play_refuses_dca_without_a_dts_row` is the same play with no lossy policy.
++/// The no-policy case is also attempted; the TV/player decides whether the source audio works.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+ fn forced_resolve_decodes_dts_in_the_app_when_the_set_has_no_dts_row() {
+@@ -3065,25 +3044,19 @@
+     assert!(!probes.is_empty() && probes.iter().all(|l| query_param(l, "audioStreamID") == Some("1")), "{requests:?}");
+ }
+ 
+-/// **Force Direct Play never mixes a surround source down** (owner, 2026-10-28, #1082). The same set (no
+-/// DTS row, the lossy policy admitting DTS) with a 5.1 DTS track: the app does not decode it to stereo,
+-/// so Force shows its refusal exactly as it did before the app decoded anything, naming the codec,
+-/// and no part URL reaches the Load.
++/// Force Direct Play does not try to downmix a surround DTS source as a workaround; it still
++/// attempts the original Part, leaving the TV/player to accept or reject the source audio.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_resolve_refuses_a_surround_dts_track_instead_of_mixing_it_down() {
++fn forced_resolve_attempts_surround_dts_without_downmixing() {
+     let (plan, _) = forced_resolve_with_policy(
+         "cold-forced-dca-surround",
+         vec![cold_track(1, "dca", "eng", true, "")],
+         "dca",
+         plx_platform::devcaps::AppLossy::Measured,
+     );
+-    let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-        panic!("a 5.1 DTS track must not be decoded to stereo under Force Direct Play, got {:?}", plan.verdict);
+-    };
+-    assert_eq!(codec, "DTS", "the read-out names the codec");
+-    assert!(plan.url.is_empty(), "no part URL may reach the Load: {}", plan.url);
+-    assert!(plan.verdict.as_ref().is_some_and(|v| v.text().contains("DTS")), "{:?}", plan.verdict);
++    assert!(plan.verdict.is_none(), "Force must try the 5.1 source without a compatibility prompt: {:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part is attempted: {}", plan.url);
+ }
+ 
+ /// **Auto direct-plays a codec in force**: a DTS-only file on a value with every lossy row in force (the
+@@ -3203,12 +3176,11 @@
+     );
+ }
+ 
+-/// **A lossy codec nothing has enabled is still refused**: TrueHD has no recorded measurement, so a
+-/// read table does not enable it and Force Direct Play ends on the audio read-out, as before. The debug
+-/// policy (`All`, the `appdecodelossy` trigger) is the contrast: the same track plays there.
++/// Force Direct Play attempts TrueHD even when no lossy decoder measurement exists. Whether audio
++/// plays is left to the TV/player; it must not block the original video attempt.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_resolve_still_refuses_an_unmeasured_lossy_codec() {
++fn forced_resolve_attempts_an_unmeasured_truehd_track() {
+     use plx_platform::devcaps::AppLossy;
+     let (plan, _) = forced_resolve_with_policy(
+         "cold-forced-truehd-unmeasured",
+@@ -3216,11 +3188,8 @@
+         "truehd",
+         AppLossy::Measured,
+     );
+-    let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-        panic!("{:?}", plan.verdict);
+-    };
+-    assert_eq!(codec, "Dolby TrueHD");
+-    assert!(plan.url.is_empty(), "no part URL may reach the Load: {}", plan.url);
++    assert!(plan.verdict.is_none(), "Force must not pre-refuse TrueHD: {:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part must be attempted: {}", plan.url);
+     let (plan, _) = forced_resolve_with_policy(
+         "cold-forced-truehd-all",
+         vec![cold_track(1, "truehd", "eng", true, "")],
+@@ -3230,30 +3199,24 @@
+     assert!(plan.verdict.is_none(), "every lossy row is enabled under the debug policy: {:?}", plan.verdict);
+ }
+ 
+-/// A learned surround refusal (the set's own DTS decoder was watched refusing 5.1) leaves a 5.1 track
+-/// with no native path, but it is still a surround track: Force Direct Play does not mix it down in the
+-/// app (owner, 2026-10-28, #1082), so even on a value the policy admits DTS on the play ends on the same
+-/// read-out `forced_direct_play_refuses_a_learned_refusal_before_the_load` pins for a value with no
+-/// policy. (The refusal narrowed DTS to two channels, so the set's own decoder keeps a stereo track.)
++/// A learned surround refusal no longer prevents Force Direct Play from attempting the original
++/// Part. The app does not downmix the source; the TV/player decides whether the audio works.
+ #[test]
+ #[cfg(feature = "devtriggers")]
+-fn forced_resolve_refuses_a_learned_surround_dts_refusal_instead_of_mixing_it_down() {
++fn forced_resolve_attempts_a_learned_surround_dts_refusal() {
+     let (plan, _) = forced_resolve_on_a_learned_dts_refusal_with(
+         "forced-learned-dts-app",
+         vec![cold_track(1, "dca", "eng", true, "")],
+         plx_platform::devcaps::AppLossy::Measured,
+     );
+-    let Some(PlayVerdict::Forced(ForcedFailure::Audio { codec })) = &plan.verdict else {
+-        panic!("a learned DTS 5.1 refusal must still refuse under Force Direct Play, got {:?}", plan.verdict);
+-    };
+-    assert_eq!(codec, "DTS");
+-    assert!(plan.url.is_empty(), "no part URL may reach the Load: {}", plan.url);
++    assert!(plan.verdict.is_none(), "a learned refusal must not block the forced attempt: {:?}", plan.verdict);
++    assert!(plan.url.contains("/library/parts/"), "the original Part is attempted: {}", plan.url);
+ }
+ 
+ /// The detail page's facts row is a read-out of what the device would do NOW, so it reads the same
+ /// start value a play would (`devcaps::start_caps`: the boot snapshot less the install's stored
+ /// refusals), not the boot snapshot. A set that announces DTS 5.1 and has watched its pipeline refuse
+-/// it must not promise "Direct Play" under Force Direct Play.
++/// Force Direct Play is explicitly best-effort, so the preview still reads as an attempt.
+ #[test]
+ fn the_facts_row_reads_the_start_value() {
+     let mut ps = crate::route::PlaybackSession::IDLE;
+@@ -3283,10 +3246,10 @@
+     assert!(plx_plex::plex::session::record_named_refusal(&dts6), "the write is queued");
+     plx_base::storage_worker::drain_for_test();
+     assert_eq!(plx_plex::plex::session::peek().native_audio_refused().len(), 1, "the row is stored");
+-    assert_ne!(
++    assert_eq!(
+         playback_preview(&detail),
+         Some(Preview::DirectPlay),
+-        "the facts row promised Direct Play for a combination this install watched the pipeline refuse"
++        "Force Direct Play still attempts the original Part after a learned audio refusal"
+     );
+     restore_direct_play_mode(DirectPlayMode::Auto);
+ }
+@@ -3316,7 +3279,7 @@
+     assert!(!audio_converted_by_server(&ps, "ac3", 6, 48_000), "an untouched codec still plays");
+     assert!(plx_platform::devcaps::caps().audio_supports("dts", 6), "the boot value is untouched");
+     ps.direct_play_mode = DirectPlayMode::Forced;
+-    assert!(!audio_converted_by_server(&ps, "dts", 6, 48_000), "Forced Direct Play refuses instead of converting");
++    assert!(!audio_converted_by_server(&ps, "dts", 6, 48_000), "Force sends the original audio instead of requesting conversion");
+ }
+ 
+ // ---- Settings > Playback engine > Experimental takes only what Standard would direct-play ----
+--- a/rust-modules/media/src/route/decision_track_memory_tests.rs
++++ b/rust-modules/media/src/route/decision_track_memory_tests.rs
+@@ -1036,10 +1036,10 @@
+     reset_session(&mut ps);
+ }
+ 
+-/// The audio commit says whether the pick stood: the memory is written on `true` only. The Forced
+-/// refusal is the one `false`.
++/// The audio commit says whether the pick stood: Force Direct Play accepts even an unsupported
++/// track as a best-effort native attempt, so the selected stream is retained.
+ #[test]
+-fn commit_audio_selection_is_false_only_for_the_forced_refusal() {
++fn commit_audio_selection_accepts_the_forced_best_effort_attempt() {
+     let mut ps = PlaybackSession::IDLE;
+     let _g = fresh_registry(&mut ps);
+     apply_plan(&mut ps, Plan::default(), "rk-ep");
+@@ -1050,8 +1050,8 @@
+     restore_direct_play_mode(DirectPlayMode::Disabled);
+     assert!(forced_direct_play(&forced));
+     let truehd = CarriedAudio { sid: 9, ordinal: 0, codec: "truehd".into(), channels: 8, can_normalize_loudness: false, immersive: false, sample_rate: 0, bit_depth: 0 };
+-    assert!(!commit_audio_selection(&mut forced, truehd), "Force Direct Play refuses a track it cannot feed");
+-    assert_eq!(cur_audio_sid(&forced), 0, "and the selection is untouched");
++    assert!(commit_audio_selection(&mut forced, truehd), "Force Direct Play attempts a track it cannot certify");
++    assert_eq!(cur_audio_sid(&forced), 9, "the selected stream is retained for the player attempt");
+     restore_direct_play_mode(DirectPlayMode::Auto);
+     reset_session(&mut ps);
+ }
+@@ -1228,11 +1228,10 @@
+     tidy();
+ }
+ 
+-/// **A pick the route refuses is not remembered.** Force Direct Play refuses a track it cannot feed
+-/// (`commit_audio_selection` is `false`); remembering it would put a track on the next episode that
+-/// this route will not play. The control: a track it CAN feed, under the same mode, is remembered.
++/// **A forced best-effort pick is remembered.** Force Direct Play deliberately attempts even an
++/// unsupported source track; remembering the explicit choice preserves it for the next episode.
+ #[test]
+-fn a_pick_the_route_refuses_writes_nothing() {
++fn a_forced_best_effort_pick_is_remembered() {
+     let mut ps = PlaybackSession::IDLE;
+     let _g = fresh_registry(&mut ps);
+     let session = session::TempSession::new("track-memory-refused");
+@@ -1243,12 +1242,9 @@
+     assert!(forced_direct_play(&ps), "setup: Force Direct Play is on");
+ 
+     let truehd = CarriedAudio { sid: 9, ordinal: 0, codec: "truehd".into(), channels: 8, can_normalize_loudness: false, immersive: false, sample_rate: 0, bit_depth: 0 };
+-    assert!(!commit_audio_pick(&mut ps, truehd, Some(japanese_eac3())), "the route refuses TrueHD it cannot feed");
+-    assert_eq!(remembered_anything(""), Vec::<TrackMemoryEntry>::new(), "and the refused pick wrote nothing");
+-
+-    let eac3 = CarriedAudio { sid: 10, ordinal: 1, codec: "eac3".into(), channels: 6, can_normalize_loudness: false, immersive: false, sample_rate: 0, bit_depth: 0 };
+-    assert!(commit_audio_pick(&mut ps, eac3, Some(japanese_eac3())), "control: a track the route can feed stands");
+-    assert_eq!(remembered(""), Some(TrackMemoryEntry::new(MACHINE, SHOW, Some(japanese_eac3()), None)));
++    let japanese_truehd = AudioMemo { lang: "jpn".into(), codec: "truehd".into(), channels: 8, ..Default::default() };
++    assert!(commit_audio_pick(&mut ps, truehd, Some(japanese_truehd.clone())), "the route accepts the best-effort TrueHD attempt");
++    assert_eq!(remembered(""), Some(TrackMemoryEntry::new(MACHINE, SHOW, Some(japanese_truehd), None)));
+     restore_direct_play_mode(DirectPlayMode::Auto);
+     tidy_write(&mut ps);
+ }
+--- a/rust-modules/media/src/route/plan.rs
++++ b/rust-modules/media/src/route/plan.rs
+@@ -1819,7 +1819,8 @@
+         }
+         let Some(client) = plx_plex::plex::client_for(env.sid) else { return base_plan() };
+         let forced = env.direct_play_mode == DirectPlayMode::Forced;
+-        let playback_quality = if forced { Quality::Original } else { env.quality };
++        let force_stream = env.direct_play_mode == DirectPlayMode::ForceDirectStream;
++        let playback_quality = if forced || force_stream { Quality::Original } else { env.quality };
+         let session = new_sess(rk);
+         let new_plan = || Plan { sess: session.clone(), ..base_plan() };
+         let queue = if !rk.is_empty() && !env.preview {
+@@ -2172,7 +2173,7 @@
+             // cannot change this candidate between the gate and Starfish Load.
+             let dv_decision = frozen_dv_decision(env.dolby_vision_mode, env.dv_capability, dovi, vcodec);
+             let dv = dv_decision.presentation;
+-            let video_dp = if forced { video_feed_supported(vcodec, dv, &env.caps) } else {
++            let video_dp = if forced || force_stream { video_feed_supported(vcodec, dv, &env.caps) } else {
+                 video_direct_plays(vcodec, src_w, src_h, dv, &env.caps)
+             };
+             // Carried to the session so the quality menu can say whether "Original" means anything for
+@@ -2244,10 +2245,10 @@
+             //   native track that honours the intent (the selected track, or a same-language non-commentary
+             //   sibling of it), (2) the app's lossy decode of the intended track
+             //   (`devcaps::Caps::app_decodes_lossy_track`; to stereo, so under Force only a track of at most two
+-            //   channels: the app never mixes a surround source down by default, and a surround track the set
+-            //   cannot decode falls through to pass 3 or to the refusal), (3) only then today's native stand-in,
+-            //   any track at all. A native sibling therefore wins over the app decode, and a commentary or a dub
+-            //   never does.
++            //   channels: the app never mixes a surround source down by default), (3) only then today's native
++            //   stand-in, any track at all. A native sibling therefore wins over the app decode, and a commentary
++            //   or a dub never does. If no compatible audio selection is found, Force still attempts the original
++            //   Part instead of installing an up-front compatibility refusal; the player may then fail after Load.
+             let natively = |codec: &str, channels: i64, rate: i64| {
+                 audio_natively_plays_with(&env.caps, env.direct_play_mode, codec, channels, rate)
+             };
+@@ -2261,8 +2262,8 @@
+                         .map(|(i, t)| (i as i32, t.codec.to_lowercase(), t.id))
+                 }).flatten();
+                 // A forced direct play has no server to convert an unplayable SESSION pick, and naming
+-                // another track for it would silently play something the viewer did not choose: it is
+-                // refused (`ForcedFailure::Audio`), as it was before the strict policy.
++                // another track for it would silently play something the viewer did not choose. Keep the
++                // selection exact; if it is not certified, the best-effort original-Part attempt still runs.
+                 let session_pick_is_exact_only = forced && env.audio_sid > 0;
+                 exact.or_else(|| {
+                     (!rk.is_empty() && !session_pick_is_exact_only)
+@@ -2490,31 +2491,25 @@
+             // row, #584) is the same case, since MDE judged the profile and not what the pipeline feeds. So is a
+             // Media-level Opus: with no track list its width is unstated (0), which the Load cannot describe
+             // (`audio_track_fits`; the engine used to refuse it at width 0, #1096), so it is not direct play.
+-            let mut directplay = (audio_sel.is_some()
+-                || (tracks.is_empty() && (acodec.is_empty() || audio_direct_plays_with(&env.caps, env.direct_play_mode, acodec, 0, 0))))
+-                && mde.as_ref().is_some_and(|v| v.original && (!forced || !v.video_forbids_copy));
+-            if forced {
+-                let mut refused_raw = String::new();
+-                let failure = if part.is_empty() { Some(ForcedFailure::NoOriginal) }
+-                    else if !streamable { Some(ForcedFailure::Container) }
+-                    else if !video_dp { Some(ForcedFailure::Video) }
+-                    else if audio_sel.is_none() && (!tracks.is_empty() || !audio_direct_plays_with(&env.caps, env.direct_play_mode, acodec, 0, 0)) {
+-                        refused_raw = refused_audio_codec(tracks, acodec, audio_prefs, env.audio_sid);
+-                        Some(ForcedFailure::Audio { codec: plx_data::metadata::friendly_codec(&refused_raw) })
+-                    } else if !rk.is_empty() && !directplay { Some(ForcedFailure::Unauthorized) }
+-                    else { None };
+-                if let Some(failure) = failure {
+-                    // The field-report line: the raw PMS spelling and the name the read-out shows, so a
+-                    // report can tell `dca` from `dts` and still names the codec.
+-                    if let ForcedFailure::Audio { codec } = &failure {
+-                        crate::player::log(&format!(
+-                            "playback_policy: Force Direct Play refused audio codec {refused_raw} ({codec})"
+-                        ));
+-                    }
+-                    plan.verdict = Some(PlayVerdict::Forced(failure));
+-                    log_memory(false);
+-                    return plan;
+-                }
++            // Force Direct Play is deliberately an attempt, not a local compatibility verdict.
++            // Plex's MDE answer is still requested for session registration and diagnostics, but a
++            // refusal must not prevent the original Part URL from being tried. This also lets video
++            // play when an audio decoder rejects the selected track; the audio may be silent.
++            let mut directplay = if forced {
++                true
++            } else {
++                (audio_sel.is_some()
++                    || (tracks.is_empty() && (acodec.is_empty() || audio_direct_plays_with(&env.caps, env.direct_play_mode, acodec, 0, 0))))
++                    && mde.as_ref().is_some_and(|v| v.original)
++            };
++            if forced && part.is_empty() {
++                // Force means try the original Part even when the device table, container or MDE
++                // says it is incompatible. The player may fail after Load; do not replace that
++                // attempt with the old "switch back to Auto" preflight prompt. With no Part URL,
++                // there is nothing the client can attempt, so this is the one unavoidable refusal.
++                plan.verdict = Some(PlayVerdict::Forced(ForcedFailure::NoOriginal));
++                log_memory(false);
++                return plan;
+             }
+             // An unreachable MDE (None after we asked, or never asked) still allows remux when the
+             // video gate and link policy do. A video-stream `transcode` (bit depth, …) forbids remux.
+@@ -2816,6 +2811,9 @@
+             // A forced burn is never a copy: the flavour that would otherwise have been the plain remux
+             // above becomes the real re-encode below, carrying the picked subtitle's id.
+             let remux = remux && !force_burn && !burn_for_audio;
++            // This flag survives seek/retry rebuilds in EncodeContract. It widens only the
++            // server-side COPY profile for this explicit mode, never ordinary Auto remuxes.
++            plan.contract.force_direct_stream = force_stream && remux;
+             // The subtitle the app draws over the remux: no burn rides the wire (`client_draws`), but the
+             // selection is still the real id (persisted, reported, kept by every rebuild).
+             // A re-resolve carrying a track the app was drawing re-asks the admission the live route asks
+@@ -3640,6 +3638,10 @@
+     sample_rate: i64,
+ ) -> bool {
+     audio_natively_plays_with(caps, mode, codec, channels, sample_rate)
++        || (mode == DirectPlayMode::Forced
++            && plx_platform::devcaps::audio_codec_id(codec).as_ref() == "opus"
++            && (1..=2).contains(&channels)
++            && plx_platform::devcaps::audio_track_fits(codec, channels, sample_rate))
+         || caps.app_decodes_lossy_track(codec, channels, sample_rate, mode == DirectPlayMode::Forced)
+ }
+ 
+@@ -4181,24 +4183,23 @@
+     SubDecision { pick: pick_dp_subtitle_account(subs, prefs, account, audio_lang), source, miss }
+ }
+ 
+-/// Software feed formats and Dolby Vision declaration support. Forced mode bypasses device bounds
+-/// for h264/hevc, but AV1 and VP9 need the table's row: a set without one has no such decoder to
+-/// feed (issue #593), so Forced cannot make it play.
++/// Known buffer-feed video formats and Dolby Vision declaration support. Force modes bypass the
++/// decoder capability table on purpose: they ask the native feed to try the source codec and let
++/// the TV/player accept or reject it. Auto continues to use `video_direct_plays` and its measured
++/// device bounds; this helper is only called by explicit force modes.
+ pub(super) fn video_feed_supported(
+     vcodec: &str,
+     dv: plx_data::metadata::DvPresentation,
+-    caps: &plx_platform::devcaps::Caps,
++    _caps: &plx_platform::devcaps::Caps,
+ ) -> bool {
+-    (matches!(vcodec, "h264" | "hevc")
+-        || (vcodec == "av1" && caps.av1)
+-        || (vcodec == "vp9" && caps.vp9))
+-        && dv.refusal().is_none()
++    matches!(vcodec, "h264" | "hevc" | "av1" | "vp9") && dv.refusal().is_none()
+ }
+ 
+ pub(super) fn direct_play_policy(mode: DirectPlayMode, policy: plx_plex::plex::LinkPolicy) -> plx_plex::plex::LinkPolicy {
+     match mode {
+         DirectPlayMode::Auto => policy,
+         DirectPlayMode::Forced => plx_plex::plex::LinkPolicy { direct_play: true, remux: false },
++        DirectPlayMode::ForceDirectStream => plx_plex::plex::LinkPolicy { direct_play: false, remux: true },
+         DirectPlayMode::Disabled => plx_plex::plex::LinkPolicy { direct_play: false, remux: policy.remux },
+     }
+ }
+@@ -4282,7 +4283,7 @@
+     env: &ResolveEnv,
+ ) -> Option<&'a plx_data::pms::MediaVersion> {
+     match env.direct_play_mode {
+-        DirectPlayMode::Forced => None,
++        DirectPlayMode::Forced | DirectPlayMode::ForceDirectStream => None,
+         DirectPlayMode::Auto | DirectPlayMode::Disabled => decodable_version(versions, &env.caps),
+     }
+ }
+--- a/rust-modules/media/src/route/plan_av1_tests.rs
++++ b/rust-modules/media/src/route/plan_av1_tests.rs
+@@ -44,9 +44,9 @@
+ }
+ 
+ #[test]
+-fn forced_feed_admits_av1_only_with_the_row() {
++fn forced_feed_attempts_av1_even_without_a_decoder_row() {
+     let dp = plx_data::metadata::DvPresentation::NotDv;
+-    assert!(!video_feed_supported("av1", dp, &plx_platform::devcaps::Caps::assumed()));
++    assert!(video_feed_supported("av1", dp, &plx_platform::devcaps::Caps::assumed()));
+     assert!(video_feed_supported("av1", dp, &caps_on()));
+     assert!(video_feed_supported("h264", dp, &plx_platform::devcaps::Caps::assumed()));
+ }
+@@ -64,10 +64,10 @@
+     let dp = plx_data::metadata::DvPresentation::NotDv;
+     // the AV1 row says nothing about VP9
+     assert!(!video_direct_plays("vp9", 1920, 1080, dp, &caps_on()));
+-    assert!(!video_feed_supported("vp9", dp, &caps_on()));
++    assert!(video_feed_supported("vp9", dp, &caps_on()), "the explicit force helper is best-effort");
+     let assumed = plx_platform::devcaps::Caps::assumed();
+     assert!(!video_direct_plays("vp9", 1920, 1080, dp, &assumed));
+-    assert!(!video_feed_supported("vp9", dp, &assumed));
++    assert!(video_feed_supported("vp9", dp, &assumed));
+ }
+ 
+ /// The VP9 twin of the AV1 rules: the table's row switches the codec on and bounds it.
+--- a/rust-modules/media/src/route/plan_track_selection_tests.rs
++++ b/rust-modules/media/src/route/plan_track_selection_tests.rs
+@@ -773,9 +773,10 @@
+     assert_eq!(pick_dp_audio_eligible(&[track], "aac", AudioLangPrefs::default(), 0, StandIn::Any, |c, n, _| caps.audio_supports(c, n)), Some((0, "aac".into(), 1)));
+ }
+ 
+-/// An Opus track whose width the Load cannot describe is not direct-playable, in either mode: the Load
+-/// needs the channel count (`opusInfo`, 1..=8 channels), and the planner asks it of the track, so
+-/// Auto converts the track and Force Direct Play shows its refusal instead of dying at the Load (#1096).
++/// An Opus track whose width the Load cannot describe is not certified as direct-playable by this
++/// helper: the Load needs the channel count (`opusInfo`, 1..=8 channels). Auto converts it. Force
++/// Direct Play nevertheless attempts the original Part; if the Load cannot handle it, failure happens
++/// after the attempt rather than at the old compatibility prompt (#1096).
+ #[test]
+ fn an_opus_track_of_unknown_width_is_not_direct_playable_in_either_mode() {
+     let caps = plx_platform::devcaps::Caps {
+@@ -790,6 +791,10 @@
+         assert!(audio_direct_plays_with(&caps, mode, "opus", 2, 48_000), "{mode:?}: stereo");
+         assert!(audio_direct_plays_with(&caps, mode, "opus", 1, 48_000), "{mode:?}: mono");
+     }
++    let unknown = plx_platform::devcaps::Caps::assumed();
++    assert!(!audio_direct_plays_with(&unknown, DirectPlayMode::Auto, "opus", 2, 48_000), "Auto still respects the missing Opus row");
++    assert!(audio_direct_plays_with(&unknown, DirectPlayMode::Forced, "opus", 2, 48_000), "Force makes the best-effort stereo attempt without a row");
++    assert!(!audio_direct_plays_with(&unknown, DirectPlayMode::Forced, "opus", 6, 48_000), "Force only widens the stereo lane here");
+     assert!(!audio_direct_plays_with(&caps, DirectPlayMode::Auto, "opus", 6, 48_000), "Auto holds the stereo bound");
+     assert!(audio_direct_plays_with(&caps, DirectPlayMode::Forced, "opus", 6, 48_000), "Force has no table ceiling");
+     assert!(audio_direct_plays_with(&caps, DirectPlayMode::Forced, "opus", 8, 48_000));
+--- a/rust-modules/media/src/route/prefs.rs
++++ b/rust-modules/media/src/route/prefs.rs
+@@ -152,12 +152,14 @@
+             DirectPlayMode::Auto => 0,
+             DirectPlayMode::Forced => 1,
+             DirectPlayMode::Disabled => 2,
++            DirectPlayMode::ForceDirectStream => 3,
+         }
+     }
+     fn from_bits(b: u16) -> Self {
+         match b {
+             1 => DirectPlayMode::Forced,
+             2 => DirectPlayMode::Disabled,
++            3 => DirectPlayMode::ForceDirectStream,
+             _ => DirectPlayMode::Auto,
+         }
+     }
+--- a/rust-modules/plex/src/plex/params.rs
++++ b/rust-modules/plex/src/plex/params.rs
+@@ -103,6 +103,10 @@
+     /// codec; the video is never re-encoded), keeps 4K/HDR.
+     /// false = full re-encode to the profile's HEVC/AC3 target at up to 4K.
+     pub remux: bool,
++    /// Best-effort video-copy mode requested by the user. Widen only the remux profile's
++    /// video-copy lanes (not its encode target) so AV1/VP9 can be copied even when the local
++    /// capability table has no decoder row. Plex may still reject or transcode the source.
++    pub force_direct_stream: bool,
+     /// The coupled profile/query/endpoint/demux contract for this encoder session.
+     pub delivery: TranscodeDelivery,
+     /// **The server must not COPY the video track — an encoder has to run.** Only meaningful on
+@@ -148,6 +152,7 @@
+     pub const fn original(remux: bool, audio: AudioEnhancements) -> Self {
+         EncodeContract {
+             remux,
++            force_direct_stream: false,
+             delivery: TranscodeDelivery::ProgressiveMkv,
+             no_video_copy: false,
+             ceiling: None,
+--- a/rust-modules/plex/src/plex/session.rs
++++ b/rust-modules/plex/src/plex/session.rs
+@@ -868,6 +868,7 @@
+     #[default]
+     Auto,
+     Forced,
++    ForceDirectStream,
+     Disabled,
+ }
+ 
+@@ -5881,7 +5882,7 @@
+             let session: Session = serde_json::from_value(value).unwrap();
+             assert_eq!(session.direct_play_mode(), DirectPlayMode::Auto);
+         }
+-        for mode in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::Disabled] {
++        for mode in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::Disabled, DirectPlayMode::ForceDirectStream] {
+             let session = Session::default().with_pref::<DirectPlayModePref>(mode);
+             let round: Session = serde_json::from_slice(&serde_json::to_vec(&session).unwrap()).unwrap();
+             assert_eq!(round.direct_play_mode(), mode);
+--- a/rust-modules/plex/src/plex/transcoder.rs
++++ b/rust-modules/plex/src/plex/transcoder.rs
+@@ -220,10 +220,25 @@
+ /// The Load payload cannot drift whatever PMS chooses: `route.rs` reads the OUTPUT codecs off
+ /// the /decision response (`decision_codecs`) and describes those, not the profile's wish.
+ fn profile_for_delivery(caps: &plx_platform::devcaps::Caps, delivery: TranscodeDelivery) -> String {
++    profile_for_delivery_with_force_direct_stream(caps, delivery, false)
++}
++
++/// The ordinary profile remains bounded by measured device rows. Explicit Force Direct Stream is
++/// different: AV1/VP9 are offered as COPY lanes only, without an encode target or decoder-row
++/// limits. This asks PMS to preserve the source video in the MKV remux while leaving audio
++/// conversion available. It is intentionally best-effort, not a claim that the TV can decode it.
++fn profile_for_delivery_with_force_direct_stream(
++    caps: &plx_platform::devcaps::Caps,
++    delivery: TranscodeDelivery,
++    force_direct_stream: bool,
++) -> String {
+     let dp_video = direct_play_video_codecs(caps).join(",");
+-    // The table-gated copy codecs, in list order. Each one is advertised only when the table
+-    // carries ITS row, and each brings the row's own bound (see `row_limits`).
+-    let copy_codecs: [(&str, bool); 2] = [("vp9", caps.vp9), ("av1", caps.av1)];
++    // The table-gated copy codecs in ordinary mode. Explicit Force Direct Stream widens only
++    // these copy lanes; the normal encode target remains the codec selected by the device table.
++    let copy_codecs: [(&str, bool); 2] = [
++        ("vp9", force_direct_stream || caps.vp9),
++        ("av1", force_direct_stream || caps.av1),
++    ];
+     // The chain's head is the ONE encode-target definition, `Caps::encode_vcodec` — the same
+     // accessor route.rs's /decision-unreachable Load-payload guess and retranscode read, so the
+     // payload can never name a codec this profile did not ask the server to produce — with h264
+@@ -242,7 +257,7 @@
+             target_video.push_str(name);
+         }
+     }
+-    let (w, h) = caps.hevc_max;
++    let (w, h) = if force_direct_stream { (8192, 8192) } else { caps.hevc_max };
+     // The codec-scoped bounds: [`Caps::raster_bound`], the codec's own row and the attempt's
+     // ceiling for it (a recovery that took a refused video out of the attempt, [`Facet::Video`]),
+     // never roomier than the shared bound, and only where it is strictly tighter. PMS's way of
+@@ -265,7 +280,8 @@
+     };
+     let mut codec_limits = String::new();
+     for (name, listed) in [("h264", true), ("hevc", caps.hevc), ("vp9", caps.vp9), ("av1", caps.av1)] {
+-        if listed {
++        let force_copy_lane = force_direct_stream && matches!(name, "vp9" | "av1");
++        if listed && !force_copy_lane {
+             codec_limits.push_str(&row_limits(name));
+         }
+     }
+@@ -273,7 +289,7 @@
+     // webOS 4 ACB family). Elsewhere the `*` bitDepth bound of 10 (HEVC Main10) would otherwise cover
+     // VP9 too, so VP9 is capped at the depth the set is known for and a deeper VP9 source takes the
+     // server route.
+-    if caps.vp9 && caps.vp9_bit_depth < 10 {
++    if !force_direct_stream && caps.vp9 && caps.vp9_bit_depth < 10 {
+         codec_limits.push_str(&format!(
+             "+add-limitation(scope=videoCodec&scopeName=vp9&type=upperBound&name=video.bitDepth&value={}&replace=true)",
+             caps.vp9_bit_depth
+@@ -333,13 +349,17 @@
+     // selected bitmap off made MDE answer transcode, which then 503'd the Original part GET
+     // ("decision is for a transcode"). [`DP_SUBTITLE_CODECS`] is the one list — MDE's
+     // `subtitleStreamID` gate reads the same constant.
++    let bit_depth_limit = if force_direct_stream {
++        String::new()
++    } else {
++        "+add-limitation(scope=videoCodec&scopeName=*&type=upperBound&name=video.bitDepth&value=10&replace=true)".to_string()
++    };
+     format!(
+         "add-direct-play-profile(type=videoProfile&container=mkv,mp4&videoCodec={dp_video}\
+          &audioCodec={dp_audio}&subtitleCodec={DP_SUBTITLE_CODECS})\
+          +add-limitation(scope=videoCodec&scopeName=*&type=upperBound&name=video.width&value={w}&replace=true)\
+          +add-limitation(scope=videoCodec&scopeName=*&type=upperBound&name=video.height&value={h}&replace=true)\
+-         +add-limitation(scope=videoCodec&scopeName=*&type=upperBound&name=video.bitDepth&value=10&replace=true)\
+-         {codec_limits}{audio_limits}+{target}",
++         {bit_depth_limit}{codec_limits}{audio_limits}+{target}",
+     )
+ }
+ 
+@@ -347,17 +367,15 @@
+     profile_for_delivery(caps, TranscodeDelivery::ProgressiveMkv)
+ }
+ 
+-/// The forced-direct-play profile: the engine's own formats, no device limits, no transcode
+-/// target. `vp9` and `av1` join the video list only when the device table lists their rows (issue
+-/// #593); a forced start never widens the codec set past what the table says the panel decodes.
++/// The forced-direct-play profile: a best-effort attempt at known feed formats, with no device
++/// limits and no transcode target. AV1/VP9 and Opus are deliberately advertised even when device
++/// discovery omitted their rows; Force Direct Play prioritizes attempting the source over a
++/// client-side compatibility refusal.
+ fn forced_direct_profile_for(caps: &plx_platform::devcaps::Caps) -> String {
+-    let mut video = "h264,hevc".to_string();
+-    if caps.vp9 {
+-        video.push_str(",vp9");
+-    }
+-    if caps.av1 {
+-        video.push_str(",av1");
+-    }
++    // Force Direct Play is an explicit user request to try the source. Keep AV1/VP9 in the
++    // advertised set even when discovery did not report a decoder row; the TV remains the final
++    // judge and can still fail the Load.
++    let video = "h264,hevc,vp9,av1".to_string();
+     // The pipeline's feed formats, DTS only under the Forced rule (`Caps::forced_admits_dts`):
+     // a profile that offered DTS to a set with no DTS row would have PMS direct-play a Load the
+     // pipeline cannot decode. The lossy app-decoded ids the policy admits follow (those not already
+@@ -367,7 +385,7 @@
+         .split(',')
+         .chain(plx_platform::devcaps::PCM_AUDIO_CODECS.split(','))
+         .chain(plx_platform::devcaps::APP_DECODED.iter().filter(|c| c.lossy).map(|c| c.id))
+-        .filter(|c| caps.forced_feeds_audio(c) || caps.app_may_decode_lossy(c))
++        .filter(|c| *c == "opus" || caps.forced_feeds_audio(c) || caps.app_may_decode_lossy(c))
+         .fold(Vec::<&str>::new(), |mut seen, c| {
+             if !seen.contains(&c) {
+                 seen.push(c);
+@@ -512,7 +530,9 @@
+         q = self
+             .playback_identity(q)
+             .str("X-Plex-Client-Profile-Name", "Generic")
+-            .str("X-Plex-Client-Profile-Extra", &profile_for_delivery(s.caps, s.contract.delivery));
++            .str("X-Plex-Client-Profile-Extra", &profile_for_delivery_with_force_direct_stream(
++                s.caps, s.contract.delivery, s.contract.force_direct_stream && s.contract.remux,
++            ));
+         if let Some(offset) = s.offset.wire_seconds() {
+             q = q.str("offset", &offset);
+         }
+@@ -784,6 +804,7 @@
+             encoder_session: "s1",
+             contract: EncodeContract {
+                 remux,
++                force_direct_stream: false,
+                 delivery: super::TranscodeDelivery::ProgressiveMkv,
+                 no_video_copy,
+                 ceiling: None,
+@@ -992,6 +1013,22 @@
+         assert!(!q.contains("directStream=0"), "{q}");
+     }
+ 
++    #[test]
++    fn force_direct_stream_query_requests_video_copy_and_uses_the_widened_profile() {
++        let mut s = spec(true, false);
++        s.contract.force_direct_stream = true;
++        let q = a_client().transcode_query(&s);
++        assert!(q.contains("directPlay=0"), "{q}");
++        assert!(q.contains("directStream=1"), "{q}");
++        assert!(q.contains("directStreamAudio=1"), "{q}");
++        assert!(q.contains("videoCodec%3Dhevc%2Ch264%2Cvp9%2Cav1"), "{q}");
++        assert!(q.contains("video.width%26value%3D8192"), "{q}");
++        assert!(!q.contains("scopeName=av1"), "no AV1 decoder-row cap in force-copy profile: {q}");
++        assert!(!q.contains("video.bitDepth"), "no 10-bit ceiling on forced copy: {q}");
++        let ordinary = a_client().transcode_query(&spec(true, false));
++        assert!(!ordinary.contains("videoCodec%3Dhevc%2Ch264%2Cvp9%2Cav1"), "Auto/ordinary remux stays bounded: {ordinary}");
++    }
++
+     /// A remux whose subtitle the app draws names none: `subtitleStreamID=0&subtitles=none` (the
+     /// MDE handshake's client-rendered spelling) and never `burn`. A burn keeps its id.
+     #[test]
+@@ -1473,13 +1510,13 @@
+     #[test]
+     fn forced_profile_offers_dca_only_with_a_dts_row() {
+         let without = super::forced_direct_profile_for(&Caps::assumed());
+-        assert_eq!(list_of(&without, "audioCodec="), ["aac", "ac3", "eac3"]);
++        assert_eq!(list_of(&without, "audioCodec="), ["aac", "ac3", "eac3", "opus"]);
+         assert!(!without.contains("dts") && !without.contains("dca"), "{without}");
+         let mut caps = Caps::assumed();
+         caps.audio.push_str(",dts");
+         caps.audio_channels.insert("dts".into(), 6);
+         let with = super::forced_direct_profile_for(&caps);
+-        assert_eq!(list_of(&with, "audioCodec="), ["aac", "ac3", "eac3", "dca"]);
++        assert_eq!(list_of(&with, "audioCodec="), ["aac", "ac3", "eac3", "dca", "opus"]);
+         assert!(!with.contains("dts"), "{with}");
+     }
+ 
+@@ -1501,7 +1538,7 @@
+         assert!(!auto.contains("scopeName=dca&type=upperBound&name=audio.samplingRate"), "no rate bound on the core: {auto}");
+         assert!(!auto.contains("dts"), "{auto}");
+         let forced = super::forced_direct_profile_for(&on);
+-        assert_eq!(list_of(&forced, "audioCodec="), ["aac", "ac3", "eac3", "dca", "mp3", "vorbis", "truehd"], "{forced}");
++        assert_eq!(list_of(&forced, "audioCodec="), ["aac", "ac3", "eac3", "dca", "opus", "mp3", "vorbis", "truehd"], "{forced}");
+         assert_eq!(super::profile_for(&off), super::profile_for(&Caps::assumed()));
+     }
+ 
+@@ -1526,7 +1563,7 @@
+         }
+         assert!(!auto.contains("scopeName=dca&type=upperBound&name=audio.samplingRate"), "a DTS core still is not: {auto}");
+         let forced = list_of(&super::forced_direct_profile_for(&on), "audioCodec=");
+-        assert_eq!(forced, ["aac", "ac3", "eac3", "dca", "mp3", "vorbis", "truehd"]);
++        assert_eq!(forced, ["aac", "ac3", "eac3", "dca", "opus", "mp3", "vorbis", "truehd"]);
+     }
+ 
+     /// **TrueHD in both profiles under the gate** (S4-5): announced up to eight channels, in the
+@@ -1545,28 +1582,26 @@
+         assert!(!auto.contains("scopeName=truehd&type=upperBound&name=audio.samplingRate"), "no rate bound: {auto}");
+         assert!(!list_of(target_of(&auto), "audioCodec=").contains(&"truehd".into()), "never a transcode target");
+         let forced = list_of(&super::forced_direct_profile_for(&on), "audioCodec=");
+-        assert_eq!(forced, ["aac", "ac3", "eac3", "dca", "mp3", "vorbis", "truehd"]);
++        assert_eq!(forced, ["aac", "ac3", "eac3", "dca", "opus", "mp3", "vorbis", "truehd"]);
+     }
+ 
+-    /// **Force Direct Play offers the lossy codec the policy enabled even where the set has no decoder
+-    /// for it**, because the app decodes it: a profile without `dca` would have MDE answer that Load with
+-    /// a transcode, and the play would end as `ForcedFailure::Unauthorized`. A codec nothing enabled
+-    /// (MP3, Vorbis, TrueHD: unmeasured) stays off, `dca` is listed once where the table has the row as
+-    /// well, and Auto's profile does not move with the policy at all.
++    /// **Force Direct Play offers the source formats as best-effort attempts**, including Opus even
++    /// where device discovery omitted a row. This is intentionally more permissive than Auto: the
++    /// TV remains the final decoder and playback can still fail after the attempt.
+     #[test]
+     fn the_forced_profile_offers_an_enabled_lossy_codec_the_set_cannot_decode() {
+         use plx_platform::devcaps::AppLossy;
+         let rowless = Caps { app_lossy: AppLossy::Measured, ..Caps::assumed() };
+         let forced = super::forced_direct_profile_for(&rowless);
+-        assert_eq!(list_of(&forced, "audioCodec="), ["aac", "ac3", "eac3", "dca"], "{forced}");
++        assert_eq!(list_of(&forced, "audioCodec="), ["aac", "ac3", "eac3", "dca", "opus"], "{forced}");
+         let mut native = rowless.clone();
+         native.audio.push_str(",dts");
+         native.audio_channels.insert("dts".into(), 6);
+-        assert_eq!(list_of(&super::forced_direct_profile_for(&native), "audioCodec="), ["aac", "ac3", "eac3", "dca"]);
++        assert_eq!(list_of(&super::forced_direct_profile_for(&native), "audioCodec="), ["aac", "ac3", "eac3", "dca", "opus"]);
+         assert_eq!(
+             list_of(&super::forced_direct_profile_for(&Caps::assumed()), "audioCodec="),
+-            ["aac", "ac3", "eac3"],
+-            "off: what shipped"
++            ["aac", "ac3", "eac3", "opus"],
++            "Force deliberately tries Opus even without a table row"
+         );
+         assert_eq!(super::profile_for(&rowless), super::profile_for(&Caps::assumed()), "Auto's profile is unchanged");
+     }
+@@ -1578,8 +1613,8 @@
+     #[test]
+     fn force_profile_advertises_engine_formats_without_device_limits_or_transcode() {
+         let p = super::forced_direct_profile_for(&Caps::assumed());
+-        assert_eq!(list_of(&p, "audioCodec="), ["aac", "ac3", "eac3"], "no DTS row on the assumed caps");
+-        assert_eq!(list_of(&p, "videoCodec="), ["h264", "hevc"]);
++        assert_eq!(list_of(&p, "audioCodec="), ["aac", "ac3", "eac3", "opus"], "Opus is a best-effort forced lane");
++        assert_eq!(list_of(&p, "videoCodec="), ["h264", "hevc", "vp9", "av1"]);
+         assert!(!p.contains("add-limitation"));
+         assert!(!p.contains("transcode-target"));
+         assert!(!p.contains("truehd"));
+@@ -1827,20 +1862,12 @@
+         assert!(!target_of(&p).contains("av1"), "{p}");
+     }
+ 
+-    /// The forced profile is the engine's own formats with no device limits: its literal is
+-    /// the assumed-caps literal (no DTS row, so no DTS), and av1 joins its codec list only when the table lists it.
++    /// The forced profile advertises the known feed formats even when device discovery has no row.
+     #[test]
+-    fn forced_profile_names_av1_only_with_the_row() {
+-        assert_eq!(
+-            super::forced_direct_profile_for(&Caps::assumed()),
+-            format!(
+-                "add-direct-play-profile(type=videoProfile&container=mkv,mp4&videoCodec=h264,hevc&audioCodec={}&subtitleCodec={})",
+-                "aac,ac3,eac3",
+-                super::DP_SUBTITLE_CODECS,
+-            )
+-        );
+-        let av1 = Caps { av1: true, av1_row: (1920, 1080, 60), ..Caps::assumed() };
+-        assert!(super::forced_direct_profile_for(&av1).contains("videoCodec=h264,hevc,av1&"));
++    fn forced_profile_always_attempts_av1_vp9_and_opus() {
++        let p = super::forced_direct_profile_for(&Caps::assumed());
++        assert!(p.contains("videoCodec=h264,hevc,vp9,av1&"), "{p}");
++        assert!(p.contains("audioCodec=aac,ac3,eac3,opus&"), "{p}");
+     }
+ 
+     /// A row with no measured bound on either axis (`0`) bounds nothing: the AV1 scope is left
+@@ -1927,6 +1954,18 @@
+         assert!(!p.contains("vp9"), "{p}");
+     }
+ 
++    #[test]
++    fn force_direct_stream_profile_adds_av1_vp9_as_copy_only_lanes() {
++        let caps = Caps::assumed();
++        let normal = super::profile_for_delivery(&caps, TranscodeDelivery::ProgressiveMkv);
++        let forced = super::profile_for_delivery_with_force_direct_stream(&caps, TranscodeDelivery::ProgressiveMkv, true);
++        assert!(!target_of(&normal).contains("vp9") && !target_of(&normal).contains("av1"), "{normal}");
++        assert!(target_of(&forced).contains("videoCodec=hevc,h264,vp9,av1"), "{forced}");
++        assert!(forced.contains("video.width&value=8192") && forced.contains("video.height&value=8192"), "{forced}");
++        assert!(!forced.contains("scopeName=vp9") && !forced.contains("scopeName=av1"), "{forced}");
++        assert!(!forced.contains("video.bitDepth"), "{forced}");
++    }
++
+     /// The fixed HLS rendition is one H.264/AAC wire contract and never names vp9.
+     #[test]
+     fn hls_target_never_names_vp9() {
+@@ -1938,12 +1977,10 @@
+         assert!(!target_of(&p).contains("vp9"), "{p}");
+     }
+ 
+-    /// Forced mode names vp9 only when the table lists it.
++    /// Force Direct Play makes the best-effort AV1/VP9 offer independent of the decoder table.
+     #[test]
+-    fn forced_profile_names_vp9_only_with_the_row() {
+-        let vp9 = Caps { vp9: true, vp9_row: (1920, 1080, 60), ..Caps::assumed() };
+-        assert!(super::forced_direct_profile_for(&vp9).contains("videoCodec=h264,hevc,vp9&"));
+-        assert!(!super::forced_direct_profile_for(&Caps::assumed()).contains("vp9"));
++    fn forced_profile_attempts_vp9_without_a_table_row() {
++        assert!(super::forced_direct_profile_for(&Caps::assumed()).contains("videoCodec=h264,hevc,vp9,av1&"));
+     }
+ 
+     // ---- Plex Pass audio DSP (issue #266, PR1): boostDialog / normalizeLoudness -----------
+--- a/rust-modules/screens/src/preferences.rs
++++ b/rust-modules/screens/src/preferences.rs
+@@ -561,7 +561,7 @@
+     if *whose == Whose::Nobody {
+         return Cow::Borrowed(if kind == Kind::Playback { page } else { msg::settings_playback_unseated() });
+     }
+-    if *field == PickerKind::Quality && direct_play == DirectPlayMode::Forced {
++    if *field == PickerKind::Quality && matches!(direct_play, DirectPlayMode::Forced | DirectPlayMode::ForceDirectStream) {
+         return Cow::Owned(format!("{} {}", msg::settings_playback_overridden(), field.copy()));
+     }
+     Cow::Borrowed(field.copy())
+@@ -598,7 +598,7 @@
+         PickerKind::IntroSkip | PickerKind::CreditsSkip => unreachable!("marker options require a frame publication"),
+         PickerKind::Quality => plx_media::route::available_quality_ladder().iter()
+             .map(|q| (q.label().into(), Value::Quality(*q))).collect(),
+-        PickerKind::DirectPlay => [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::Disabled]
++        PickerKind::DirectPlay => [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::ForceDirectStream, DirectPlayMode::Disabled]
+             .into_iter().map(|m| (mode_label(m).into(), Value::DirectPlay(m))).collect(),
+         PickerKind::SubtitleSize => SubtitleSize::LADDER.into_iter()
+             .map(|s| (subtitle_size_label(s).into(), Value::SubtitleSize(s))).collect(),
+@@ -646,7 +646,7 @@
+     match field {
+         PickerKind::DirectPlay => direct_play_readout(direct_play).into(),
+         // Force Direct Play plays the original file whatever this says (the row's sentence tells it).
+-        PickerKind::Quality if direct_play == DirectPlayMode::Forced => plx_platform::i18n::msg::settings_playback_overridden_value().into(),
++        PickerKind::Quality if matches!(direct_play, DirectPlayMode::Forced | DirectPlayMode::ForceDirectStream) => plx_platform::i18n::msg::settings_playback_overridden_value().into(),
+         PickerKind::ForcedSubtitles => forced_readout(prefs.map_or(0, |p| p.subtitle_forced)).into(),
+         // Only the foreign-audio mode has a short form (es does not fit beside the label); the
+         // other two modes show the picker's own label.
+@@ -713,7 +713,12 @@
+     form
+ }
+ fn mode_label(mode: DirectPlayMode) -> &'static str {
+-    match mode { DirectPlayMode::Auto => plx_platform::i18n::msg::settings_playback_auto(), DirectPlayMode::Forced => plx_platform::i18n::msg::settings_playback_forced(), DirectPlayMode::Disabled => plx_platform::i18n::msg::settings_playback_disabled() }
++    match mode {
++        DirectPlayMode::Auto => plx_platform::i18n::msg::settings_playback_auto(),
++        DirectPlayMode::Forced => plx_platform::i18n::msg::settings_playback_forced(),
++        DirectPlayMode::ForceDirectStream => plx_platform::i18n::msg::settings_playback_force_direct_stream(),
++        DirectPlayMode::Disabled => plx_platform::i18n::msg::settings_playback_disabled(),
++    }
+ }
+ use plx_appkit::track_menu::{subtitle_position_label, subtitle_size_label, subtitle_tone_label};
+ fn hdr_overlay_label(brightness: HdrOverlayBrightness) -> &'static str {
+@@ -770,6 +775,7 @@
+ fn direct_play_readout(mode: DirectPlayMode) -> &'static str {
+     match mode {
+         DirectPlayMode::Forced => plx_platform::i18n::msg::settings_playback_forced_short(),
++        DirectPlayMode::ForceDirectStream => plx_platform::i18n::msg::settings_playback_force_direct_stream_short(),
+         _ => mode_label(mode),
+     }
+ }
+--- a/rust-modules/screens/src/preferences_text_fit_tests.rs
++++ b/rust-modules/screens/src/preferences_text_fit_tests.rs
+@@ -67,7 +67,7 @@
+         }
+         // Forced reads the Quality row's value as "Overridden".
+         check_field_section(&format!("{tag} quality overridden detail"), &playback(Quality::Original, DirectPlayMode::Forced), &mut out);
+-        for direct_play in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::Disabled] {
++        for direct_play in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::ForceDirectStream, DirectPlayMode::Disabled] {
+             check_field_section(&format!("{tag} direct_play={direct_play:?}"), &playback(Quality::Original, direct_play), &mut out);
+         }
+         for size in plx_media::route::SubtitleSize::LADDER {
+@@ -176,7 +176,7 @@
+     let mut out = Vec::new();
+     for language in SHIPPED {
+         let _guard = language_on_this_thread_for_test(language);
+-        for mode in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::Disabled] {
++        for mode in [DirectPlayMode::Auto, DirectPlayMode::Forced, DirectPlayMode::ForceDirectStream, DirectPlayMode::Disabled] {
+             let value = direct_play_readout(mode);
+             let table = table_of(
+                 Section::new("")
+--- a/rust-modules/src/app/playback.rs
++++ b/rust-modules/src/app/playback.rs
+@@ -201,7 +201,9 @@
+     }
+ }
+ 
+-/// **The failure read-out's fix for Force Direct Play** — `FailureAction::PlayAutomatically`.
++/// Explicit, user-invoked fallback from a forced Direct Play attempt —
++/// `FailureAction::PlayAutomatically`. Forced playback failures no longer offer this action
++/// automatically; it remains available to explicit retry flows for compatibility.
+ ///
+ /// A PERSISTENT switch, deliberately, not a one-shot: Force is what made this play fail, and it
+ /// would make the next unsupported file fail the same way. The preference moves to Auto now (the
