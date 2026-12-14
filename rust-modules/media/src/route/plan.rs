@@ -3664,23 +3664,6 @@ fn pick_dp_audio_mode(
         |codec, channels, rate| audio_direct_plays_with(caps, mode, codec, channels, rate))
 }
 
-/// The codec of the audio track a refused Force Direct Play was going to play: the first intent
-/// ([`audio_intents`]) that names a track, else the file's default, else the first track; with no
-/// track list, the Media-level `acodec` (possibly empty). Raw PMS spelling.
-fn refused_audio_codec(
-    tracks: &[plx_data::metadata::Stream], acodec: &str, prefs: AudioLangPrefs<'_>, session_pick: i64,
-) -> String {
-    let index = audio_intents(tracks, prefs, session_pick).into_iter().find_map(|intent| match intent {
-        AudioIntent::Selection(i) => Some(i),
-        AudioIntent::Language(l) => tracks.iter().position(|s| lang_matches(l, &s.lang_code)),
-        AudioIntent::FileDefault => tracks.iter().position(|s| s.default),
-    });
-    match index.or((!tracks.is_empty()).then_some(0)) {
-        Some(i) => tracks[i].codec.clone(),
-        None => acodec.to_owned(),
-    }
-}
-
 /// The source audio stream the viewer intends (an exact session pick, else the preferences'
 /// choice, else the file default), before any eligible-codec filter or sibling stand-in. It
 /// names the source for [`SourceSelection`] and the URI qualifier; it never ranks or replaces the
