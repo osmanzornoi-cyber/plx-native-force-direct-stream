@@ -3093,6 +3093,27 @@ pub(super) fn build_stream(off: &plx_base::task::OffFrame, rk: &str, part: &str,
                     audio,
                 );
             }
+            if plan.contract.force_direct_stream {
+                match decision.as_ref() {
+                    None => {
+                        crate::player::log(
+                            "force-direct-stream: Plex /decision returned no usable response",
+                        );
+                    }
+                    Some(mc) => {
+                        let lanes = decision_lanes(mc);
+                        let codecs = decision_codecs(mc)
+                            .map(|(v, a)| format!("{v}/{a}"))
+                            .unwrap_or_else(|| "unstated".to_owned());
+                        let refused = refusal(mc);
+
+                        crate::player::log(&format!(
+                            "force-direct-stream: Plex decision video={:?} audio={:?} codecs={} refusal={:?}",
+                            lanes.video, lanes.audio, codecs, refused
+                        ));
+                    }
+                }
+            }
             let mut accepted_pms_recipe = None;
             let mut accepted_pms_output = None;
             if let Some(mc) = &decision {
