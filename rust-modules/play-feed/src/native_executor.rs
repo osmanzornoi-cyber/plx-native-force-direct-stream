@@ -2014,6 +2014,24 @@ pub fn with_window_id(mt: &MainThread, p: &str, hooks: &PrepareHooks) -> String 
 
 
 
+fn refuse_video(lv: crate::LoadVideo, caps: &plx_platform::devcaps::Caps, allow_unlisted_av1: bool) -> bool {
+    crate::load_video_refused(lv, caps)
+        && !(allow_unlisted_av1 && matches!(lv, crate::LoadVideo::Av1))
+}
+
+#[test]
+fn only_forced_av1_can_bypass_a_missing_row() {
+    use crate::LoadVideo::{Av1, H264, H265, Vp9};
+    let mut caps = plx_platform::devcaps::Caps::assumed();
+    assert!(refuse_video(Av1, &caps, false));
+    assert!(!refuse_video(Av1, &caps, true));
+    for codec in [H264, H265, Vp9] {
+        assert_eq!(refuse_video(codec, &caps, true), crate::load_video_refused(codec, &caps));
+    }
+    caps.av1 = true;
+    assert!(!refuse_video(Av1, &caps, false));
+}
+
 /// Resolve the physical Load payload and arm its retractable clock/native epochs. The
 /// already-selected route supplies only frozen source facts; no route or Plex state is read here.
 pub fn prepare_native_open(
@@ -2069,13 +2087,17 @@ pub fn prepare_native_open(
             shared.fail_demux_latch(hooks.load_refusal_latch);
             return Err(PrepareRefusal::Refused);
         };
-        if crate::load_video_refused(lv, &plx_platform::devcaps::caps()) {
+        let caps = plx_platform::devcaps::caps();
+        if refuse_video(lv, &caps, open.allow_unlisted_av1) {
             plx_base::eventlog::log(&format!(
                 "start_bufferfeed: {} stream but the device table lists no such decoder; refusing the Load",
                 lv.payload_name()
             ));
             shared.fail_demux_latch(hooks.load_refusal_latch);
             return Err(PrepareRefusal::Refused);
+        }
+        if matches!(lv, crate::LoadVideo::Av1) && !caps.av1 {
+            plx_base::eventlog::log("start_bufferfeed: forced AV1 without decoder row; attempting Load");
         }
         video_declared = lv.payload_name();
         // Record what the payload ACTUALLY says, for the diagnostics read-out — including the

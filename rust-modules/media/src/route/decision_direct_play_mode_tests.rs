@@ -5,6 +5,27 @@ use super::test_support::*;
 use std::time::Duration;
 
 #[test]
+fn unlisted_av1_requires_an_explicit_source_or_copy() {
+    let mut ps = PlaybackSession::IDLE;
+    ps.direct_play_mode = DirectPlayMode::Forced;
+    assert!(allow_unlisted_av1(&ps));
+    ps.direct_play_mode = DirectPlayMode::ForceDirectStream;
+    ps.cur_contract.remux = true;
+    ps.cur_contract.no_video_copy = false;
+    ps.cur_contract.force_direct_stream = false;
+    assert!(!allow_unlisted_av1(&ps));
+    ps.cur_contract.force_direct_stream = true;
+    assert!(allow_unlisted_av1(&ps));
+    ps.cur_contract.no_video_copy = true;
+    assert!(!allow_unlisted_av1(&ps));
+    ps.cur_contract.no_video_copy = false;
+    for mode in [DirectPlayMode::Auto, DirectPlayMode::Disabled] {
+        ps.direct_play_mode = mode;
+        assert!(!allow_unlisted_av1(&ps));
+    }
+}
+
+#[test]
 fn direct_play_modes_compose_with_each_quality_ceiling() {
     for q in QUALITY_LADDER {
         for measured in [(0, 0, 0), (3_000, 1280, 720), (60_000, 3840, 2160)] {

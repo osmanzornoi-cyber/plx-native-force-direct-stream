@@ -167,6 +167,7 @@ pub struct OpenStream {
     pub origin: OpenOrigin,
     pub path: String,
     pub video_codec: String,
+    pub allow_unlisted_av1: bool,
     pub audio_codec: String,
     pub pcm_is_lossy: bool,
     pub audio_channels: i64,

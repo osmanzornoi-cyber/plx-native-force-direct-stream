@@ -131,6 +131,7 @@ impl FeedOpenRequest {
                 },
                 path: source.path,
                 video_codec: route::stream_vcodec(ps),
+                allow_unlisted_av1: route::allow_unlisted_av1(ps),
                 audio_codec,
                 pcm_is_lossy: route::stream_pcm_is_lossy(ps),
                 audio_channels,

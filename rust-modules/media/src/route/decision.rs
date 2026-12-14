@@ -9152,6 +9152,16 @@ pub fn forced_direct_play(ps: &PlaybackSession) -> bool {
     ps.direct_play_mode == DirectPlayMode::Forced
 }
 
+/// Only an explicit original or a forced video copy may try unlisted AV1.
+pub(crate) fn allow_unlisted_av1(ps: &PlaybackSession) -> bool {
+    match ps.direct_play_mode {
+        DirectPlayMode::Forced => !is_transcoding(ps),
+        DirectPlayMode::ForceDirectStream => ps.cur_contract.force_direct_stream
+            && ps.cur_contract.remux && !ps.cur_contract.no_video_copy,
+        _ => false,
+    }
+}
+
 pub fn audio_track_direct_plays(ps: &PlaybackSession, codec: &str, channels: i64, sample_rate: i64) -> bool {
     audio_direct_plays_with(&ps.attempt_caps(), ps.direct_play_mode, codec, channels, sample_rate)
 }
