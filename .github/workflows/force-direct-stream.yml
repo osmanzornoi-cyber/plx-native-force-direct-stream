@@ -1,0 +1,16 @@
+
+name: Force Direct Stream Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show runner architecture
+        run: uname -m
